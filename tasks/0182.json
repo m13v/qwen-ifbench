@@ -1,0 +1,92 @@
+{
+  "task_id": 182,
+  "prompt": "Give me a background section for a dissertation on the question What are the evolving tactics and strategies employed by scammers in the digital age, and how can individuals and organisations better protect themselves against these threats?  Each sentence must have a longer sequence of consecutive alliterative words than the previous one.",
+  "instructions": [
+    {
+      "id": "sentence:alliteration_increment",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 5.569553917041048,
+      "started_at": "2026-12-11T22:15:54.390570+00:00",
+      "finished_at": "2026-12-11T22:15:59.960399+00:00",
+      "source_receipt_sha256": "dc44a7d85f1f82d746ed500f6321db80119e3fc03ae1754aafbbdaece007252d"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 4.993299707944971,
+      "started_at": "2026-12-11T23:38:31.027633+00:00",
+      "finished_at": "2026-12-11T23:38:36.021191+00:00",
+      "source_receipt_sha256": "ff4919313f9a5fedab0db1fe9c13441ee92ab8c902b3ff8fe4c6cf5d645ab951"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 5.201577958010603,
+      "started_at": "2026-12-11T23:55:18.534367+00:00",
+      "finished_at": "2026-12-11T23:55:23.736264+00:00",
+      "source_receipt_sha256": "84b35c6a076cb92188e99405a5d57b955a2b7daab2a135aaed9c5f522dd17505"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 18.55420331307687,
+      "started_at": "2026-12-11T22:43:20.104167+00:00",
+      "finished_at": "2026-12-11T22:43:38.658511+00:00",
+      "source_receipt_sha256": "eb9c82b8d62371d69219cfca7ff71d92a30c2efd19bb367675aa328143e31b99"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 18.513912314083427,
+      "started_at": "2026-12-12T00:05:06.793975+00:00",
+      "finished_at": "2026-12-12T00:05:25.307992+00:00",
+      "source_receipt_sha256": "7c93211eb1bd876b59c17a5cd489e302b2451dcb5a58af58d52efccfda0b6e97"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 18.998877356993034,
+      "started_at": "2026-12-12T00:47:18.897643+00:00",
+      "finished_at": "2026-12-12T00:47:37.896668+00:00",
+      "source_receipt_sha256": "d06b18721db7d8c96343c5d0e1bd609a08be5420798f6122546c6ce0fae89213"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "In the digital domain, deceptive digital dupes deploy daring, deliberate, and deeply disguised data-driven designs.  \nCunning cybercriminals craft complex, covert, and calculated campaigns that exploit vulnerabilities, often with chilling, calculated precision.  \nSophisticated social engineering schemes, spear-phishing scams, and stealthy malware infiltrations increasingly target unsuspecting users with escalating, alarming, and alarming frequency.  \nPhishing ploys, ransomware raids, and identity theft intrusions now leverage artificial intelligence, automated tools, and adaptive algorithms to mimic legitimate services with astonishing, almost indistinguishable accuracy.  \nAdvanced persistent threats, zero-day exploits, and polymorphic malware now evolve with such rapid, relentless, and relentless innovation that traditional defenses falter under the pressure.  \nModern fraudsters, armed with deepfake deception, AI-generated content, and real-time data harvesting, orchestrate intricate, multi-layered, and highly personalized attacks that challenge even the most vigilant, well-resourced, and well-prepared institutions.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "be7ff2e4997477e99b4b49cd431e860959cedc809369daa6c3e9d8f63aabb446",
+      "token_ids_sha256": "79f8c39c1c29807965a8e60fdf57cc78fb2d6834c6802524273e6c6bebeed774",
+      "token_ids": [641, 279, 7377, 7947, 11, 80274, 7377, 22737, 288, 10517, 58672, 11, 44972, 11, 323, 17247, 78087, 821, 31405, 14431, 13, 2303, 34, 11216, 20847, 98395, 82, 10770, 6351, 11, 56493, 11, 323, 16588, 20686, 429, 32194, 51127, 11, 3545, 448, 61624, 11, 16588, 16052, 13, 2303, 85232, 4532, 657, 3590, 14667, 30856, 11, 40863, 62737, 10976, 63055, 11, 323, 46965, 88, 39731, 42264, 804, 14756, 2169, 91551, 65348, 3847, 448, 76057, 11, 56276, 11, 323, 56276, 11639, 13, 2303, 3357, 10976, 281, 33298, 11, 57586, 1664, 51481, 11, 323, 9569, 27383, 10582, 35707, 1431, 32064, 20443, 11229, 11, 27498, 7375, 11, 323, 47132, 25185, 311, 55359, 22745, 3516, 448, 48913, 11, 4558, 1257, 88647, 480, 13403, 13, 2303, 35457, 24999, 17736, 11, 7168, 11228, 62388, 11, 323, 44933, 40869, 39731, 1431, 37580, 448, 1741, 11048, 11, 59035, 11, 323, 59035, 18770, 429, 8606, 45516, 25484, 465, 1212, 279, 7262, 13, 2303, 48452, 16124, 12570, 11, 17445, 448, 5538, 30570, 63475, 11, 15235, 16185, 2213, 11, 323, 1931, 7246, 821, 65647, 11, 69884, 7698, 56116, 11, 7299, 47335, 291, 11, 323, 7548, 34549, 8776, 429, 8645, 1496, 279, 1429, 80234, 11, 1632, 11588, 53392, 11, 323, 1632, 21334, 7212, 14336, 13, 151645]
+    },
+    "b": {
+      "text": "In the digital domain, deceptive digital dupes deploy daring, deliberate, and deeply disguised digital devices to deceive, defraud, and devastate vulnerable victims.  \nCybercriminals craft cunning, calculated, and carefully concealed cyber-attacks, exploiting vulnerabilities with stealthy, sophisticated, and systematic strategies.  \nFraudulent forces fabricate fake financial forms, forge forged files, and funnel funds through fraudulent, fast-moving, and frequently hidden financial pathways.  \nScammers simulate secure, seamless, and seemingly sincere online interfaces, manipulating users with misleading messages, malicious links, and manipulative malware.  \nPhishing perpetrators perpetrate persistent, personalized, and perilous attacks, leveraging psychological manipulation, social engineering, and data harvesting techniques.  \nMalicious actors manipulate, mislead, and monetize digital identities, exploiting weak passwords, outdated software, and unpatched systems with alarming, audacious, and automated precision.  \nOrganizations, overwhelmed by escalating, evolving, and increasingly complex cyber threats, must implement robust, resilient, and regularly updated cybersecurity defenses.  \nIndividuals, increasingly targeted by tailored, tenacious, and technologically advanced scams, need training, tools, and tenacity to detect, defend, and deter digital deception.  \nUltimately, a unified, proactive, and persistent approach—combining awareness, adaptation, and advanced technological safeguards—is essential to counteract the ever-expanding, ever-evolving, and ever-more-dangerous landscape of digital fraud.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "4d7fc417c0a35ff2468c69cbd040f765ff02d726ab05084536ecb1202312ba92",
+      "token_ids_sha256": "600e3c5ace28fa1fba014d0b30194e3a32f45d70539fcba4afa75dbefb646af2",
+      "token_ids": [641, 279, 7377, 7947, 11, 80274, 7377, 22737, 288, 10517, 58672, 11, 44972, 11, 323, 17247, 78087, 7377, 7611, 311, 92828, 11, 707, 97957, 11, 323, 22440, 349, 19563, 12415, 13, 2303, 56715, 652, 98395, 82, 10770, 80679, 11, 16588, 11, 323, 15516, 43033, 20847, 12, 80110, 11, 70601, 51127, 448, 46965, 88, 11, 26779, 11, 323, 36438, 14830, 13, 2303, 78056, 661, 28480, 8437, 13055, 349, 12418, 5896, 7586, 11, 56628, 53199, 3542, 11, 323, 60219, 10514, 1526, 53883, 11, 4937, 85472, 11, 323, 13814, 8177, 5896, 42914, 13, 2303, 3326, 42057, 37453, 9767, 11, 46870, 11, 323, 22660, 48324, 2860, 24099, 11, 62514, 3847, 448, 37209, 6605, 11, 38170, 7746, 11, 323, 14609, 22160, 39731, 13, 2303, 3357, 10976, 65346, 21585, 7698, 24999, 11, 34549, 11, 323, 59292, 782, 8776, 11, 76482, 23187, 33686, 11, 3590, 14667, 11, 323, 821, 65647, 12538, 13, 2303, 29600, 9627, 19571, 36635, 11, 5786, 26060, 11, 323, 57091, 551, 7377, 39421, 11, 70601, 7469, 33716, 11, 40526, 3162, 11, 323, 650, 3400, 291, 5942, 448, 56276, 11, 6136, 19430, 11, 323, 27498, 16052, 13, 2303, 23227, 8040, 11, 42106, 553, 76057, 11, 40928, 11, 323, 14756, 6351, 20847, 17736, 11, 1969, 4211, 21765, 11, 58680, 11, 323, 15502, 6049, 61442, 45516, 13, 2303, 43159, 82, 11, 14756, 17112, 553, 40791, 11, 5779, 19430, 11, 323, 2799, 29350, 10847, 63055, 11, 1184, 4862, 11, 7375, 11, 323, 5779, 4018, 311, 11140, 11, 10505, 11, 323, 4040, 7377, 63475, 13, 2303, 66243, 11, 264, 42690, 11, 58214, 11, 323, 24999, 5486, 2293, 21873, 5740, 17526, 11, 33085, 11, 323, 10847, 29016, 76920, 54334, 7565, 311, 5546, 531, 279, 3512, 18376, 25591, 11, 3512, 90245, 19648, 11, 323, 3512, 49914, 12025, 782, 18414, 315, 7377, 16124, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "a6794a151405f21b3c1986fc552b760b9b6318782d776860ced39f3a0b4d3a25",
+  "prompt_token_ids": [151644, 872, 198, 35127, 752, 264, 4004, 3772, 369, 264, 36345, 389, 279, 3405, 3555, 525, 279, 40928, 25342, 323, 14830, 19446, 553, 1136, 42057, 304, 279, 7377, 4231, 11, 323, 1246, 646, 7775, 323, 28433, 2664, 6016, 5577, 2348, 1493, 17736, 30, 220, 8886, 11652, 1969, 614, 264, 5021, 8500, 315, 23921, 678, 2015, 1388, 4244, 1091, 279, 3681, 825, 13, 151645, 198, 151644, 77091, 198]
+}

@@ -1,0 +1,94 @@
+{
+  "task_id": 47,
+  "prompt": "Every 5th word of your response must be in Japanese. rewrite: Focusing on Quality Assurance will allow us to align knowledge on what Quality Assurance is all about, and the responsibilities we all play a part in when embedding quality outcomes.",
+  "instructions": [
+    {
+      "id": "count:words_japanese",
+      "kwargs": {
+        "N": 5.0
+      }
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 3.1615956670138985,
+      "started_at": "2026-12-11T22:09:14.286662+00:00",
+      "finished_at": "2026-12-11T22:09:17.448422+00:00",
+      "source_receipt_sha256": "83be0265748f99678b2d7af10604ee4ff82c10e34f51ba420e60ea2f631df2df"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 4.473378750029951,
+      "started_at": "2026-12-11T23:31:19.608686+00:00",
+      "finished_at": "2026-12-11T23:31:24.082287+00:00",
+      "source_receipt_sha256": "d4c5bd17daf435a919cfd612afb65e7bfc55bbc643a5442ff62484ebc1651846"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 2.965119667002,
+      "started_at": "2026-12-11T23:49:21.822032+00:00",
+      "finished_at": "2026-12-11T23:49:24.787326+00:00",
+      "source_receipt_sha256": "ebc2a096d6c93fe1b5791dbd641851f0119262a905a45c7d51408a2b2ad01754"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 7.8128887579077855,
+      "started_at": "2026-12-11T22:27:22.101722+00:00",
+      "finished_at": "2026-12-11T22:27:29.914729+00:00",
+      "source_receipt_sha256": "3ef06adff7a8c23bcd2b6b7336676e3f835a605087442b4b0aff9c83bd602178"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 7.825526131899096,
+      "started_at": "2026-12-11T23:48:56.213529+00:00",
+      "finished_at": "2026-12-11T23:49:04.039152+00:00",
+      "source_receipt_sha256": "be9d53040f8157a2a798f1a8fe780dd7dd9bc417323f33ee748030a2523085e3"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 7.791690677055158,
+      "started_at": "2026-12-12T00:31:23.860515+00:00",
+      "finished_at": "2026-12-12T00:31:31.652314+00:00",
+      "source_receipt_sha256": "ecf13007118b8971fe42613fc9e759c21a0d790c4bedda3021401353a511a46e"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "Focusing on Quality Assurance will allow us to align knowledge on what Quality Assurance is all about, and the responsibilities we all play a part in when embedding quality outcomes.  \n**品質保証** (seihin hoshō) is essential for maintaining standards, and each team member contributes to this goal.  \nBy emphasizing consistency, we ensure that every process reflects our commitment to excellence.  \n**継続的改善** (keizokuteki kaizen) drives progress, and collaboration strengthens our foundation.  \nTogether, we build a culture where quality is not just a target, but a shared value.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "ffa918cefc0313821cd0531a237e4291ab1ea00c320124ad7c5001fed4ffad89",
+      "token_ids_sha256": "ae0fa63d4d61c90c7219f0fb7fc15b1ad76235dded0ae01be6fef79e03e5776a",
+      "token_ids": [37, 86495, 389, 17927, 83782, 686, 2138, 601, 311, 5285, 6540, 389, 1128, 17927, 83782, 374, 678, 911, 11, 323, 279, 27323, 582, 678, 1486, 264, 949, 304, 979, 39088, 4271, 19554, 13, 2303, 334, 114994, 32463, 28145, 120, 334, 320, 325, 6996, 258, 305, 9267, 55661, 8, 374, 7565, 369, 20337, 10659, 11, 323, 1817, 2083, 4462, 42972, 311, 419, 5795, 13, 2303, 1359, 80903, 28137, 11, 582, 5978, 429, 1449, 1882, 25963, 1039, 15155, 311, 37556, 13, 2303, 334, 99324, 247, 124468, 9370, 104009, 334, 320, 440, 449, 562, 1070, 6642, 16502, 23678, 8, 20118, 5098, 11, 323, 20031, 95831, 1039, 16266, 13, 2303, 80987, 11, 582, 1936, 264, 7674, 1380, 4271, 374, 537, 1101, 264, 2169, 11, 714, 264, 6094, 897, 13, 151645]
+    },
+    "b": {
+      "text": "Focusing on Quality Assurance will allow us to align knowledge on what Quality Assurance is all about, and the responsibilities we all play a part in when embedding quality outcomes.  \n**品質保証** (seihin hoshō) is essential for maintaining standards, and each team member contributes to this goal.  \nBy emphasizing consistency, we ensure that every process reflects our commitment to excellence.  \n**継続的改善** (keizokuteki kaizen) drives progress, and collaboration strengthens our foundation.  \nWhen we prioritize quality, we build trust and deliver value to our stakeholders.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "5c11845c7003b0c413aad622d29dd224c2084bcf8e33fc3bb9ad877a4082c950",
+      "token_ids_sha256": "12d5084190266e043517880b8251f3c7aae1f9275d384b60c357da367631d397",
+      "token_ids": [37, 86495, 389, 17927, 83782, 686, 2138, 601, 311, 5285, 6540, 389, 1128, 17927, 83782, 374, 678, 911, 11, 323, 279, 27323, 582, 678, 1486, 264, 949, 304, 979, 39088, 4271, 19554, 13, 2303, 334, 114994, 32463, 28145, 120, 334, 320, 325, 6996, 258, 305, 9267, 55661, 8, 374, 7565, 369, 20337, 10659, 11, 323, 1817, 2083, 4462, 42972, 311, 419, 5795, 13, 2303, 1359, 80903, 28137, 11, 582, 5978, 429, 1449, 1882, 25963, 1039, 15155, 311, 37556, 13, 2303, 334, 99324, 247, 124468, 9370, 104009, 334, 320, 440, 449, 562, 1070, 6642, 16502, 23678, 8, 20118, 5098, 11, 323, 20031, 95831, 1039, 16266, 13, 2303, 4498, 582, 62552, 4271, 11, 582, 1936, 6950, 323, 6359, 897, 311, 1039, 38110, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "f96d1b709d8518c59f06f9e6f4ec03d3cf0c0dd1bcf9a08d523de5949fc9cbee",
+  "prompt_token_ids": [151644, 872, 198, 11510, 220, 20, 339, 3409, 315, 697, 2033, 1969, 387, 304, 10769, 13, 18130, 25, 434, 86495, 389, 17927, 83782, 686, 2138, 601, 311, 5285, 6540, 389, 1128, 17927, 83782, 374, 678, 911, 11, 323, 279, 27323, 582, 678, 1486, 264, 949, 304, 979, 39088, 4271, 19554, 13, 151645, 198, 151644, 77091, 198]
+}

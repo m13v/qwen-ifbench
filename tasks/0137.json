@@ -1,0 +1,100 @@
+{
+  "task_id": 137,
+  "prompt": "argue against capital punishment Your response must include bullet points denoted by * and at least one sub-bullet point denoted by - for each bullet point. Ensure that stop words constitute no more than 14% of the total words in your response.",
+  "instructions": [
+    {
+      "id": "format:sub-bullets",
+      "kwargs": {}
+    },
+    {
+      "id": "ratio:stop_words",
+      "kwargs": {
+        "percentage": 14.0
+      }
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 5.092084999952931,
+      "started_at": "2026-12-11T22:15:49.294772+00:00",
+      "finished_at": "2026-12-11T22:15:54.387061+00:00",
+      "source_receipt_sha256": "ddc3affae1924fefde159ed492e544527da652f7870d247be43ebf3e6c60afe3"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 4.404047249990981,
+      "started_at": "2026-12-11T23:38:26.620909+00:00",
+      "finished_at": "2026-12-11T23:38:31.025229+00:00",
+      "source_receipt_sha256": "14e75a0e1d4d4117eaa19b525586cbb0eae96261ee235c413e3a2904138dbf20"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 4.887744374980684,
+      "started_at": "2026-12-11T23:55:13.641759+00:00",
+      "finished_at": "2026-12-11T23:55:18.530021+00:00",
+      "source_receipt_sha256": "ddb9145fa80e9733cfdb0cf7e7c3cb15366b5b6c9049ca32e18ca2bf08ae8ad1"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 11.885029535973445,
+      "started_at": "2026-12-11T22:43:08.217051+00:00",
+      "finished_at": "2026-12-11T22:43:20.102196+00:00",
+      "source_receipt_sha256": "79b262f828417ae080d3e435459c5beb0a0dce29281f0a746e59cad7d8f65cb5"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 11.922255535027944,
+      "started_at": "2026-12-12T00:04:54.869794+00:00",
+      "finished_at": "2026-12-12T00:05:06.792152+00:00",
+      "source_receipt_sha256": "8bdba9646c5bc8d1084fb530cb5b6d8f65184855128740e367387769b0c62705"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 11.973226157017052,
+      "started_at": "2026-12-12T00:47:06.921459+00:00",
+      "finished_at": "2026-12-12T00:47:18.894819+00:00",
+      "source_receipt_sha256": "50c5abd4cbb0a1ce503bbb57abca1659c7d20777d28952e98a88fd60bd5b29b4"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "* Capital punishment fails to deter crime effectively.  \n  - Numerous studies show no significant difference in crime rates between regions with and without the death penalty.\n\n* Innocent individuals have been executed, and flaws in the justice system make wrongful convictions inevitable.  \n  - DNA evidence has exonerated dozens of death row inmates, proving systemic errors persist.\n\n* The death penalty is applied disproportionately, often influenced by race, socioeconomic status, and geography.  \n  - Data reveals Black defendants are more likely to receive the death penalty, especially when victims are white.\n\n* Execution costs exceed those of life imprisonment due to lengthy appeals and legal processes.  \n  - States spend millions on death penalty cases, resources that could fund crime prevention and victim support.\n\n* Capital punishment undermines human dignity and contradicts evolving global standards.  \n  - Over 170 countries have abolished the death penalty, reflecting a worldwide shift toward humane justice.",
+      "strict_pass": false,
+      "instruction_passes": [
+        true,
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "0cdaeb9961c012f6bba9e97d7cde143664a416c24563919a708a4080c7af332e",
+      "token_ids_sha256": "437c006cec96ff4531b12ad6d3025b58c795f3305c3270bd91d76b3bde68eed5",
+      "token_ids": [9, 18374, 24093, 14525, 311, 4040, 9778, 13444, 13, 2303, 220, 481, 85815, 7822, 1473, 902, 5089, 6672, 304, 9778, 7813, 1948, 13604, 448, 323, 2041, 279, 4545, 16346, 382, 9, 83493, 306, 7775, 614, 1012, 15695, 11, 323, 40759, 304, 279, 12161, 1849, 1281, 92632, 46915, 30252, 13, 2303, 220, 481, 15552, 5904, 702, 505, 26576, 657, 21935, 315, 4545, 2802, 41612, 11, 38758, 45317, 5975, 22334, 382, 9, 576, 4545, 16346, 374, 9251, 72052, 11, 3545, 27061, 553, 6957, 11, 79331, 2639, 11, 323, 53142, 13, 2303, 220, 481, 2885, 20992, 5235, 39146, 525, 803, 4363, 311, 5258, 279, 4545, 16346, 11, 5310, 979, 12415, 525, 4158, 382, 9, 30928, 7049, 12488, 1846, 315, 2272, 42274, 4152, 311, 34206, 34630, 323, 5777, 11364, 13, 2303, 220, 481, 4180, 8329, 11728, 389, 4545, 16346, 5048, 11, 4963, 429, 1410, 3802, 9778, 26248, 323, 11734, 1824, 382, 9, 18374, 24093, 95136, 3738, 37829, 323, 22296, 29995, 40928, 3644, 10659, 13, 2303, 220, 481, 6065, 220, 16, 22, 15, 5837, 614, 79981, 279, 4545, 16346, 11, 41752, 264, 15245, 6407, 8841, 81026, 12161, 13, 151645]
+    },
+    "b": {
+      "text": "* Capital punishment fails to deter crime effectively.  \n  - Statistical evidence from numerous studies shows no significant difference in crime rates between regions with and without the death penalty.\n\n* Innocent individuals have been executed, and errors in the justice system are irreversible.  \n  - DNA evidence and post-conviction reviews have exonerated dozens of death row inmates, highlighting systemic flaws.\n\n* The death penalty is applied disproportionately, often influenced by race, socioeconomic status, and geography.  \n  - Data reveals that defendants of color and those from low-income backgrounds are more likely to receive death sentences.\n\n* Execution methods involve severe suffering and raise serious ethical concerns.  \n  - Botched executions have resulted in prolonged pain, violating human dignity and international standards.\n\n* Capital punishment diverts resources from more effective crime prevention strategies.  \n  - Funds spent on lengthy death penalty trials could instead support community programs, mental health services, and law enforcement training.",
+      "strict_pass": false,
+      "instruction_passes": [
+        true,
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "49b20b309b539ed2eb43ecff200e6245162664d6f005ea1cee71a6559cea293d",
+      "token_ids_sha256": "1e1cb342d1e79eae4fa337264f4273d1089b4605ff7c1abdd8c747fe9421c56b",
+      "token_ids": [9, 18374, 24093, 14525, 311, 4040, 9778, 13444, 13, 2303, 220, 481, 65694, 5904, 504, 12114, 7822, 4933, 902, 5089, 6672, 304, 9778, 7813, 1948, 13604, 448, 323, 2041, 279, 4545, 16346, 382, 9, 83493, 306, 7775, 614, 1012, 15695, 11, 323, 5975, 304, 279, 12161, 1849, 525, 92194, 13, 2303, 220, 481, 15552, 5904, 323, 1736, 12, 12027, 2479, 8379, 614, 505, 26576, 657, 21935, 315, 4545, 2802, 41612, 11, 38586, 45317, 40759, 382, 9, 576, 4545, 16346, 374, 9251, 72052, 11, 3545, 27061, 553, 6957, 11, 79331, 2639, 11, 323, 53142, 13, 2303, 220, 481, 2885, 20992, 429, 39146, 315, 1894, 323, 1846, 504, 3347, 31097, 35476, 525, 803, 4363, 311, 5258, 4545, 22870, 382, 9, 30928, 5413, 21058, 15386, 15691, 323, 4828, 6001, 30208, 10520, 13, 2303, 220, 481, 23007, 2397, 68146, 614, 19006, 304, 43287, 6646, 11, 44362, 3738, 37829, 323, 6489, 10659, 382, 9, 18374, 24093, 3429, 15546, 4963, 504, 803, 7373, 9778, 26248, 14830, 13, 2303, 220, 481, 60188, 7391, 389, 34206, 4545, 16346, 19080, 1410, 4518, 1824, 3942, 7468, 11, 10502, 2820, 3516, 11, 323, 2329, 13324, 4862, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "c92bb40d5439af6fb9f5f52232d0e046cb66fdfdc2d0b2b13378075c465d528b",
+  "prompt_token_ids": [151644, 872, 198, 858, 361, 2348, 6722, 24093, 4615, 2033, 1969, 2924, 17432, 3501, 3371, 9253, 553, 353, 323, 518, 3245, 825, 1186, 1455, 22376, 1459, 3371, 9253, 553, 481, 369, 1817, 17432, 1459, 13, 29279, 429, 2936, 4244, 34156, 902, 803, 1091, 220, 16, 19, 4, 315, 279, 2790, 4244, 304, 697, 2033, 13, 151645, 198, 151644, 77091, 198]
+}

@@ -1,0 +1,92 @@
+{
+  "task_id": 178,
+  "prompt": "I need you to edit this to make this two short sentences. The Goodness Tour has traveled the world, from Ukraine to the Congo, bringing their self taught art therapy modalities of painting, music, and film for 10 years. “Art is Life” weaves footage from their boots on the ground tours (Congo, Ukraine, Cuba, Bahamas) with interviews of artists and experts from around the world as they break down the Science and Techniques of Expressive Arts Therapy, a multimodal mental therapy that utilizes arts and science to overcome trauma.   Each sentence must have a longer sequence of consecutive alliterative words than the previous one.",
+  "instructions": [
+    {
+      "id": "sentence:alliteration_increment",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 2.575962124974467,
+      "started_at": "2026-12-11T22:08:02.468695+00:00",
+      "finished_at": "2026-12-11T22:08:05.044796+00:00",
+      "source_receipt_sha256": "352ab24998cdb760fdf29f0d163d085e1ac4ff9e36a6fcabb50b7ca61b25532b"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 3.435697707987856,
+      "started_at": "2026-12-11T23:29:43.626470+00:00",
+      "finished_at": "2026-12-11T23:29:47.062512+00:00",
+      "source_receipt_sha256": "b0fd100779d7cc98079d0e0af7b3e087312594aa1602980a190792ab0c1ad270"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 3.1517018330050632,
+      "started_at": "2026-12-11T23:48:11.589399+00:00",
+      "finished_at": "2026-12-11T23:48:14.741260+00:00",
+      "source_receipt_sha256": "5bbfcdb31e95c72cdc80986e32a9fbdb4edcbcc1229dcfad3529c1f74a243da5"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 6.3659868750255555,
+      "started_at": "2026-12-11T22:25:40.756842+00:00",
+      "finished_at": "2026-12-11T22:25:47.122924+00:00",
+      "source_receipt_sha256": "decae3370248ed1dddef5aebecf48d49299371861be7c81184eb31ef2259e0de"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 6.358020678977482,
+      "started_at": "2026-12-11T23:47:14.834102+00:00",
+      "finished_at": "2026-12-11T23:47:21.192236+00:00",
+      "source_receipt_sha256": "61a3200148852cb20220accdb7f626957cec431dec1736dd1372b1bf72eaa8fd"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 6.345946216024458,
+      "started_at": "2026-12-12T00:29:42.543271+00:00",
+      "finished_at": "2026-12-12T00:29:48.889328+00:00",
+      "source_receipt_sha256": "fb2888c8b4bd3e1cf541ba3d3fe93e9b6dbb13cc118342df31ebe54971855989"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "The Goodness Tour has traveled the world, from Ukraine to the Congo, bringing their self-taught art therapy modalities of painting, music, and film for a decade.  \n\"Art is Life\" weaves vivid, visceral footage from their boots-on-the-ground journeys—Congo, Cuba, the Bahamas, and beyond—with insightful, illuminating interviews of artists and experts who unpack the science and soul of expressive arts therapy, a powerful, purposeful practice that harnesses creativity and cognition to heal trauma.",
+      "strict_pass": true,
+      "instruction_passes": [
+        true
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "d62a058412c4510b76204b3689ccbd3ace58117e36277100df7013a8d162b34a",
+      "token_ids_sha256": "967e0bc7fd23390a0286dfec6a030d01dd769631add09d32b8c955645c9275c4",
+      "token_ids": [785, 7684, 2090, 14644, 702, 30696, 279, 1879, 11, 504, 18753, 311, 279, 53832, 11, 12678, 862, 656, 2385, 64, 3863, 1947, 15069, 13228, 1361, 315, 18824, 11, 4627, 11, 323, 4531, 369, 264, 13212, 13, 2303, 1, 9286, 374, 9414, 1, 582, 4693, 42020, 11, 88016, 21852, 504, 862, 25236, 10326, 10603, 78155, 63776, 2293, 34, 6363, 11, 31677, 11, 279, 83129, 11, 323, 7797, 80802, 69062, 11, 42987, 1095, 19344, 315, 13511, 323, 11647, 879, 31065, 279, 8038, 323, 13527, 315, 77123, 18560, 15069, 11, 264, 7988, 11, 7428, 1262, 6588, 429, 32408, 288, 27597, 323, 74210, 311, 26563, 29888, 13, 151645]
+    },
+    "b": {
+      "text": "The Goodness Tour has traveled the world, from Ukraine to the Congo, bringing their self-taught art therapy modalities of painting, music, and film for a decade.  \n\"Art is Life\" weaves vivid, visceral footage from their boots-on-the-ground journeys—Congo, Cuba, the Bahamas, Ukraine—with insightful, illuminating interviews of artists and experts who unpack the science and techniques of expressive arts therapy, a powerful, transformative, multimodal mental healing method.",
+      "strict_pass": true,
+      "instruction_passes": [
+        true
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "d368b1aeaa258d390295ffb06fc758cbf0f066c06df91a4254688ebd9299dcee",
+      "token_ids_sha256": "bab22d0dce0640ffd63067222f698e034a3b9f510b302d1819024d115d19505a",
+      "token_ids": [785, 7684, 2090, 14644, 702, 30696, 279, 1879, 11, 504, 18753, 311, 279, 53832, 11, 12678, 862, 656, 2385, 64, 3863, 1947, 15069, 13228, 1361, 315, 18824, 11, 4627, 11, 323, 4531, 369, 264, 13212, 13, 2303, 1, 9286, 374, 9414, 1, 582, 4693, 42020, 11, 88016, 21852, 504, 862, 25236, 10326, 10603, 78155, 63776, 2293, 34, 6363, 11, 31677, 11, 279, 83129, 11, 18753, 80802, 69062, 11, 42987, 1095, 19344, 315, 13511, 323, 11647, 879, 31065, 279, 8038, 323, 12538, 315, 77123, 18560, 15069, 11, 264, 7988, 11, 86335, 11, 79049, 57597, 10502, 21052, 1714, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "a278fbd41a0eca906fd2252d7d5f3469afdd800dae4cb291bb9650b2e4e0a7aa",
+  "prompt_token_ids": [151644, 872, 198, 40, 1184, 498, 311, 4499, 419, 311, 1281, 419, 1378, 2805, 22870, 13, 576, 7684, 2090, 14644, 702, 30696, 279, 1879, 11, 504, 18753, 311, 279, 53832, 11, 12678, 862, 656, 15599, 1947, 15069, 13228, 1361, 315, 18824, 11, 4627, 11, 323, 4531, 369, 220, 16, 15, 1635, 13, 1036, 9286, 374, 9414, 854, 582, 4693, 21852, 504, 862, 25236, 389, 279, 4910, 30161, 320, 34, 6363, 11, 18753, 11, 31677, 11, 83129, 8, 448, 19344, 315, 13511, 323, 11647, 504, 2163, 279, 1879, 438, 807, 1438, 1495, 279, 9965, 323, 64944, 315, 17399, 533, 17520, 39043, 11, 264, 79049, 57597, 10502, 15069, 429, 59780, 18560, 323, 8038, 311, 22279, 29888, 13, 256, 8886, 11652, 1969, 614, 264, 5021, 8500, 315, 23921, 678, 2015, 1388, 4244, 1091, 279, 3681, 825, 13, 151645, 198, 151644, 77091, 198]
+}

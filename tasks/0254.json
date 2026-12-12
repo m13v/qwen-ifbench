@@ -1,0 +1,94 @@
+{
+  "task_id": 254,
+  "prompt": "The response should not repeat any word more than 2 times. create me a description for a collection of watch bands called Sirius that features a square buckle.",
+  "instructions": [
+    {
+      "id": "words:repeats",
+      "kwargs": {
+        "small_n": 2.0
+      }
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 3.101875708962325,
+      "started_at": "2026-12-11T22:12:25.998499+00:00",
+      "finished_at": "2026-12-11T22:12:29.100584+00:00",
+      "source_receipt_sha256": "54b2ddfb1fc8b3c3f61db6185c1f873aaa430559708d8eeefb5df851f2ac3f16"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 3.3096657499554567,
+      "started_at": "2026-12-11T23:34:58.513161+00:00",
+      "finished_at": "2026-12-11T23:35:01.823017+00:00",
+      "source_receipt_sha256": "b7930f54235b929d1e8e23a97d6969ab7814f27cd6a0b46802b08b5b68489667"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 2.775943458022084,
+      "started_at": "2026-12-11T23:52:16.107347+00:00",
+      "finished_at": "2026-12-11T23:52:18.883450+00:00",
+      "source_receipt_sha256": "8b6c944a3b30fd4f45062b4d1a17754d9e5c59645e43012c42d0b6a2219444c7"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 7.095626010093838,
+      "started_at": "2026-12-11T22:35:17.347325+00:00",
+      "finished_at": "2026-12-11T22:35:24.443050+00:00",
+      "source_receipt_sha256": "7e70ec2aeed3522b1533fe7d1f8db530e717431896dabb5ccfe8a4132c76be8f"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 7.118773735011928,
+      "started_at": "2026-12-11T23:56:55.431442+00:00",
+      "finished_at": "2026-12-11T23:57:02.550307+00:00",
+      "source_receipt_sha256": "40a75a61ef138286cc164c6d198545443373123717100c262dec6e0d1fc135b0"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 7.103195418021642,
+      "started_at": "2026-12-12T00:39:17.417377+00:00",
+      "finished_at": "2026-12-12T00:39:24.520666+00:00",
+      "source_receipt_sha256": "b6e0e68e3e7f7e4214b9f4f75dcca03a0b420fcbf6c2e75d8ddc4c584c03881b"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "Introducing Sirius — a bold fusion of precision and elegance. Each band in this collection showcases a sleek, geometric square buckle, designed to command attention with minimalist strength. Crafted from premium materials, Sirius offers durability and refined style, perfect for modern adventurers and discerning wearers. The clean lines and balanced proportions elevate any timepiece, transforming it into a statement of individuality. Whether paired with leather, metal, or textile, Sirius delivers unmatched versatility and timeless appeal. Embrace the horizon with a band that stands out, defined by form and function.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "c4e8842565937847dde8c1c0aa6ca151cc5d83620badef7d506c5aa9e26213fe",
+      "token_ids_sha256": "1bd8985da66380fc8fc679a250e533d1a6d0d06ae87befcebb91512a1c0d3061",
+      "token_ids": [1072, 59537, 60034, 1959, 264, 13939, 36508, 315, 16052, 323, 63443, 13, 8886, 7055, 304, 419, 4426, 70749, 264, 47394, 11, 52484, 9334, 79995, 11, 6188, 311, 3210, 6529, 448, 71670, 8170, 13, 24009, 291, 504, 14848, 7236, 11, 60034, 6081, 38565, 323, 37191, 1707, 11, 4727, 369, 6481, 87713, 323, 41545, 287, 9850, 388, 13, 576, 4240, 5128, 323, 23831, 48792, 68630, 894, 882, 22362, 11, 45790, 432, 1119, 264, 5114, 315, 3842, 487, 13, 13139, 34426, 448, 17553, 11, 9317, 11, 476, 65538, 11, 60034, 27321, 68377, 59012, 323, 57005, 14303, 13, 5748, 31237, 279, 34074, 448, 264, 7055, 429, 13352, 700, 11, 4512, 553, 1352, 323, 729, 13, 151645]
+    },
+    "b": {
+      "text": "Introducing Sirius — a bold fusion of precision and elegance. Each band in this collection showcases a sleek, geometric square buckle, designed to command attention with minimalist strength. Crafted from premium materials, Sirius offers durability and refined style, perfect for modern adventurers and discerning wearers. The clean lines and balanced proportions elevate any timepiece, transforming it into a statement of confidence. Whether paired with leather, metal, or textile, Sirius delivers unmatched versatility and timeless appeal. Embrace the horizon with a band that stands out, defined by form and function.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "a2929067083a7bb1eb95e91e8a9ff710e4e6c7e9f87ba42dc6188f435ebab792",
+      "token_ids_sha256": "fc52576c2475841cecad751a2dd068ecb649bd93c2045feac154735c30000511",
+      "token_ids": [1072, 59537, 60034, 1959, 264, 13939, 36508, 315, 16052, 323, 63443, 13, 8886, 7055, 304, 419, 4426, 70749, 264, 47394, 11, 52484, 9334, 79995, 11, 6188, 311, 3210, 6529, 448, 71670, 8170, 13, 24009, 291, 504, 14848, 7236, 11, 60034, 6081, 38565, 323, 37191, 1707, 11, 4727, 369, 6481, 87713, 323, 41545, 287, 9850, 388, 13, 576, 4240, 5128, 323, 23831, 48792, 68630, 894, 882, 22362, 11, 45790, 432, 1119, 264, 5114, 315, 12136, 13, 13139, 34426, 448, 17553, 11, 9317, 11, 476, 65538, 11, 60034, 27321, 68377, 59012, 323, 57005, 14303, 13, 5748, 31237, 279, 34074, 448, 264, 7055, 429, 13352, 700, 11, 4512, 553, 1352, 323, 729, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "a762810d40ccf361ec6b9f1d69533c6b0cdb2184320dc4c45a1cd28435bef492",
+  "prompt_token_ids": [151644, 872, 198, 785, 2033, 1265, 537, 13153, 894, 3409, 803, 1091, 220, 17, 3039, 13, 1855, 752, 264, 4008, 369, 264, 4426, 315, 3736, 20892, 2598, 60034, 429, 4419, 264, 9334, 79995, 13, 151645, 198, 151644, 77091, 198]
+}

@@ -1,0 +1,92 @@
+{
+  "task_id": 91,
+  "prompt": "I need help coming up with a family name for my character, Juliana.   People refer to her as \"the witch of many eyes\" due to how her magic works.   Her name makes both fey and devils shake in their boots, as her loquacious linguistic prowess leaves them in awe, and more often then not, on the losing end of a deal.  Write each word on a new line.",
+  "instructions": [
+    {
+      "id": "format:newline",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 1.2677086250041611,
+      "started_at": "2026-12-11T22:08:06.030797+00:00",
+      "finished_at": "2026-12-11T22:08:07.298590+00:00",
+      "source_receipt_sha256": "de6d1e3de651ca6520f7dc1b595f3ce802e9562dce1247b64e06cf77c17a16e3"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 1.6466640830039978,
+      "started_at": "2026-12-11T23:29:48.379836+00:00",
+      "finished_at": "2026-12-11T23:29:50.026642+00:00",
+      "source_receipt_sha256": "f3d1441d5e5d48cfbf1dc34f2e6eadbc6fd9bf2867f0e61feb8265378380b191"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 0.9999971250072122,
+      "started_at": "2026-12-11T23:48:15.529304+00:00",
+      "finished_at": "2026-12-11T23:48:16.529377+00:00",
+      "source_receipt_sha256": "846d68c139c4c09995d9215f06fbd47464e78975dd585ee274631e63531b151d"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 3.005767679074779,
+      "started_at": "2026-12-11T22:25:49.388196+00:00",
+      "finished_at": "2026-12-11T22:25:52.394068+00:00",
+      "source_receipt_sha256": "411b0d738b892cff8941d6e630ab766016a8695e4f91be3b79dabd8768006309"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 2.9820026630768552,
+      "started_at": "2026-12-11T23:47:23.466858+00:00",
+      "finished_at": "2026-12-11T23:47:26.448943+00:00",
+      "source_receipt_sha256": "bcf3ee31c6ea477a104939fd8099549a693b81ff8d6b22c7c12a35660bd2fb8f"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 2.9810137300519273,
+      "started_at": "2026-12-12T00:29:51.157081+00:00",
+      "finished_at": "2026-12-12T00:29:54.138189+00:00",
+      "source_receipt_sha256": "037ef3be02caa1a1f63f5c2766a98b12f5d585f4b617e6e468283151fa04edf5"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "Juliana  \nVeythar  \nOculis  \nMireth  \nSylphara  \nDraevan  \nNyxara  \nThalassien  \nVeltharion  \nZynara",
+      "strict_pass": true,
+      "instruction_passes": [
+        true
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "d40b9c03c07364fafa0a9fae487fe1aeedb9ea7775a136787ad34a62fbc8de0a",
+      "token_ids_sha256": "3e98ea91b152ee66b54a07746585984cb737e39c9d643d906efe1cee539535bc",
+      "token_ids": [28085, 12417, 2303, 53, 1195, 339, 277, 2303, 46, 3314, 285, 2303, 44, 554, 339, 2303, 50, 3923, 759, 5059, 2303, 35, 956, 5120, 276, 2303, 45, 51826, 5059, 2303, 1001, 278, 395, 3591, 2303, 49506, 339, 277, 290, 2303, 57, 1872, 5059, 151645]
+    },
+    "b": {
+      "text": "Veyl  \nThornmire  \nOcclara  \nDuskbane  \nSylphara  \nMireth  \nEldrin  \nVespera  \nNytheris  \nZarathis",
+      "strict_pass": true,
+      "instruction_passes": [
+        true
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "1e9a7d2c4bc0733af26a90da7241f9e08a4ba1b57c55937d0c81b81cc9058469",
+      "token_ids_sha256": "fcc27213a6015e34d0859bfee5918399c23e76bc7e0d1cb85a220ccd5a26fe1c",
+      "token_ids": [53, 1195, 75, 2303, 1001, 1512, 76, 554, 2303, 46, 66, 564, 5059, 2303, 35, 355, 21310, 2145, 2303, 50, 3923, 759, 5059, 2303, 44, 554, 339, 2303, 36, 507, 25288, 2303, 53, 69038, 64, 2303, 98092, 696, 285, 2303, 57, 277, 587, 285, 151645]
+    }
+  },
+  "prompt_token_sha256": "033c5ab8b5b9f97e7897442b48cfa64f2b42d0b13dfbba07bb95a9efd51ccdb9",
+  "prompt_token_ids": [151644, 872, 198, 40, 1184, 1492, 5001, 705, 448, 264, 2997, 829, 369, 847, 3668, 11, 10057, 12417, 13, 256, 8853, 8300, 311, 1059, 438, 330, 1782, 36382, 315, 1657, 6414, 1, 4152, 311, 1246, 1059, 10963, 4278, 13, 256, 6252, 829, 3643, 2176, 1152, 88, 323, 3483, 8669, 26025, 304, 862, 25236, 11, 438, 1059, 775, 446, 19430, 64667, 73060, 10901, 1105, 304, 50417, 11, 323, 803, 3545, 1221, 537, 11, 389, 279, 13188, 835, 315, 264, 3484, 13, 220, 9645, 1817, 3409, 389, 264, 501, 1555, 13, 151645, 198, 151644, 77091, 198]
+}

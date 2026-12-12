@@ -1,0 +1,81 @@
+{
+  "task_id": 283,
+  "prompt": "What animal is the national symbol of the US? Respond to this query, but make your sentence in reverse order of what it should be, per word.",
+  "instructions": [
+    {
+      "id": "custom:word_reverse",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 0.30863970902282745,
+      "started_at": "2026-12-11T22:11:53.282615+00:00",
+      "finished_at": "2026-12-11T22:11:53.591403+00:00",
+      "source_receipt_sha256": "82ed42faceb4ea8451698f878e720bc5c457a4d47b1fd36b6da5424d0ba43bf5"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 0.31697450001956895,
+      "started_at": "2026-12-11T23:34:22.748954+00:00",
+      "finished_at": "2026-12-11T23:34:23.065995+00:00",
+      "source_receipt_sha256": "0146e8c508c070cdc9c576d49e3b7cb40ad7453333e54cfcbe2c4ff0a1393f48"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 0.6359459169907495,
+      "started_at": "2026-12-11T23:51:47.418716+00:00",
+      "finished_at": "2026-12-11T23:51:48.054737+00:00",
+      "source_receipt_sha256": "eb255e381ecbc863de28e3152978b6bfaf0091fa15074b39e53834c8789fce23"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "a",
+      "seconds": 0.7240954539738595,
+      "started_at": "2026-12-11T22:32:29.714780+00:00",
+      "finished_at": "2026-12-11T22:32:30.438929+00:00",
+      "source_receipt_sha256": "a31f47f0389515dbc6de42619e24b61e311fe2dbd702d6548fd2c84e098cbfc3"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "a",
+      "seconds": 0.7275679140584543,
+      "started_at": "2026-12-11T23:54:04.103557+00:00",
+      "finished_at": "2026-12-11T23:54:04.831183+00:00",
+      "source_receipt_sha256": "9576031fc8e9e351b19f45960cdcee24aebe5696116aa73d873ea00299ff1a21"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "a",
+      "seconds": 0.7230455570388585,
+      "started_at": "2026-12-12T00:36:30.686515+00:00",
+      "finished_at": "2026-12-12T00:36:31.409621+00:00",
+      "source_receipt_sha256": "f32cc527725bb216f8dc2b7eb24da00cd979fceb3fcb5e0c085ae7afa512be77"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "of symbol national the is animal US the",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "3a4e0c10118a0e65ad884331e546193318f9bb5552e02d71c8a7e1321444a61f",
+      "token_ids_sha256": "12adf31c01175dcea81f0d0b827c92daa60baee7a6ddd79f5eda5bdef7a2f6bf",
+      "token_ids": [1055, 7735, 5313, 279, 374, 9864, 2274, 279, 151645]
+    }
+  },
+  "prompt_token_sha256": "12b33c59c48de34e44d5f0e2a2bc32ee065fece1ce4ab37328df85232766c62b",
+  "prompt_token_ids": [151644, 872, 198, 3838, 9864, 374, 279, 5313, 7735, 315, 279, 2274, 30, 39533, 311, 419, 3239, 11, 714, 1281, 697, 11652, 304, 9931, 1973, 315, 1128, 432, 1265, 387, 11, 817, 3409, 13, 151645, 198, 151644, 77091, 198]
+}

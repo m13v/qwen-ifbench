@@ -1,0 +1,92 @@
+{
+  "task_id": 109,
+  "prompt": "Write a paragraph containing the following. Don't use flowery language and place the reader in first person/ Scenes might include solitary birthdays that morph into insights on self-reliance, quiet dinners that offer space for deep parental bonds, and the mature realization of the weight of carrying family expectations alone. This subject is worth exploring to uncover how the only child experience shapes an individual's outlook on solitude, independence, and family dynamics. A key question may be: In what ways does being an only child influence one's approach to life's challenges and relationships?  Nest parentheses (and [brackets {and braces}]) at least 5 levels deep.",
+  "instructions": [
+    {
+      "id": "format:parentheses",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 13.756692167022265,
+      "started_at": "2026-12-11T22:14:56.168818+00:00",
+      "finished_at": "2026-12-11T22:15:09.925975+00:00",
+      "source_receipt_sha256": "7f7093ef1512fc225f50027573825cb995456095db1db6b36a350b7057a17cdf"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 13.916358707996551,
+      "started_at": "2026-12-11T23:37:37.533401+00:00",
+      "finished_at": "2026-12-11T23:37:51.450211+00:00",
+      "source_receipt_sha256": "cb5ab7fd83637cbe7f186f618d6ae61cb1e151bd3a73333a9649c0cc5ed1a5ce"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 12.16734316694783,
+      "started_at": "2026-12-11T23:54:27.984334+00:00",
+      "finished_at": "2026-12-11T23:54:40.152139+00:00",
+      "source_receipt_sha256": "6edaa34b2b1e3e09c80c14c13496b264672b2c55109b9e27d92e55a4440639e7"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 21.687771999044344,
+      "started_at": "2026-12-11T22:41:23.146049+00:00",
+      "finished_at": "2026-12-11T22:41:44.833947+00:00",
+      "source_receipt_sha256": "16af058462de98fbf0ade9bc9550b8a31ddc378b2c75ee4fe5c40e2be236aa99"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 21.724864705000073,
+      "started_at": "2026-12-12T00:03:09.393364+00:00",
+      "finished_at": "2026-12-12T00:03:31.118348+00:00",
+      "source_receipt_sha256": "84d1b135585de0bedc86d87c9804a2f9aa8738742e4826f657c84d77356f3075"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 21.698454584926367,
+      "started_at": "2026-12-12T00:45:21.912934+00:00",
+      "finished_at": "2026-12-12T00:45:43.611581+00:00",
+      "source_receipt_sha256": "2b2caecc392ba99fefab3a7a473da1f670404f68342de3d50f2ac6a4f0ce8212"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "I turned thirty-five this year, and like the last four birthdays, I celebrated alone—just me, a takeout container, and the hum of the refrigerator. (I used to think solitude was a void, but now I see it as a space where I’ve learned to listen to myself.) (The silence isn’t empty; it’s full of decisions I’ve made without compromise.) (I remember my mother once said, “You’ll never know what it’s like to have a sibling to share the load,” and I didn’t understand then how heavy that load would become.) (Now, when my father calls to ask if I’ve “settled down,” I don’t answer with a lie—I just say, “I’m fine,” and hang up.) (I’ve stopped pretending I don’t feel the weight of being the one who remembers every family photo, every unspoken expectation, every quiet hope they never voiced.) [And yet, in the quiet of my kitchen, I’ve begun to realize that this solitude isn’t a flaw—it’s a foundation.] [I don’t need someone else to validate my choices, because I’ve had to make them all myself.] [I’ve learned to cook, to fix things, to sit with grief without needing to explain it.] {The truth is, I’ve become my own anchor.} {I don’t rely on others to carry me through, because I’ve always been the one who carries them.} {And that’s not a burden—it’s a kind of strength.} {But still, sometimes, I wonder: if I’d had a sister or brother, would I have learned to lean instead of stand?} {Would I have known how to share the weight, or would I still be the only one holding it?} {And in that moment, I feel both grateful and a little sad—grateful for the independence, sad for the loneliness that came with it.} {But I’m not asking for pity. I’m asking: what does it mean to grow up as the only child in a family that loves you too much to let you go?} {And how do you build a life when the only person you’ve ever had to rely on is yourself?} {The answer isn’t in the past—it’s in the quiet, in the way I now choose to be alone, not because I have to, but because I want to.} {And that, I think, is the real lesson.} {Not that I’m alone—but that I’m enough.}",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "9df8296bffd7177658eab68498878c07a76a8cc8357af1c560cc1fb9f073eab6",
+      "token_ids_sha256": "c1e2c8498ff3b952e92280365c026843c249674ab94f9833413ff8ddd587c310",
+      "token_ids": [40, 6519, 26127, 35299, 419, 1042, 11, 323, 1075, 279, 1537, 3040, 91850, 11, 358, 27185, 7484, 2293, 4250, 752, 11, 264, 1896, 411, 5476, 11, 323, 279, 2784, 315, 279, 44944, 13, 320, 40, 1483, 311, 1744, 98444, 572, 264, 737, 11, 714, 1431, 358, 1490, 432, 438, 264, 3550, 1380, 358, 3982, 9498, 311, 8844, 311, 7037, 6138, 320, 785, 21162, 4436, 1405, 4287, 26, 432, 748, 2480, 315, 11181, 358, 3982, 1865, 2041, 29385, 6138, 320, 40, 6099, 847, 6554, 3055, 1053, 11, 1036, 2610, 4700, 2581, 1414, 1128, 432, 748, 1075, 311, 614, 264, 44223, 311, 4332, 279, 2795, 2419, 323, 358, 3207, 1405, 3535, 1221, 1246, 8811, 429, 2795, 1035, 3635, 6138, 320, 7039, 11, 979, 847, 6981, 6738, 311, 2548, 421, 358, 3982, 1036, 66514, 832, 1495, 2419, 358, 1513, 1405, 4226, 448, 264, 10246, 50657, 1101, 1977, 11, 1036, 40, 4249, 6915, 2419, 323, 14678, 705, 6138, 320, 40, 3982, 10497, 54806, 358, 1513, 1405, 2666, 279, 4680, 315, 1660, 279, 825, 879, 42357, 1449, 2997, 6548, 11, 1449, 650, 51758, 30193, 11, 1449, 11340, 3900, 807, 2581, 51368, 6138, 508, 3036, 3602, 11, 304, 279, 11340, 315, 847, 9780, 11, 358, 3982, 21376, 311, 13083, 429, 419, 98444, 4436, 1405, 264, 25700, 43503, 748, 264, 16266, 24719, 508, 40, 1513, 1405, 1184, 4325, 770, 311, 9593, 847, 11454, 11, 1576, 358, 3982, 1030, 311, 1281, 1105, 678, 7037, 24719, 508, 40, 3982, 9498, 311, 4296, 11, 311, 5046, 2513, 11, 311, 2444, 448, 37284, 2041, 32821, 311, 10339, 432, 24719, 314, 785, 8046, 374, 11, 358, 3982, 3635, 847, 1828, 17105, 13, 92, 314, 40, 1513, 1405, 17188, 389, 3800, 311, 6777, 752, 1526, 11, 1576, 358, 3982, 2677, 1012, 279, 825, 879, 23377, 1105, 13, 92, 314, 3036, 429, 748, 537, 264, 22305, 43503, 748, 264, 3093, 315, 8170, 13, 92, 314, 3983, 2058, 11, 7025, 11, 358, 5775, 25, 421, 358, 6925, 1030, 264, 12923, 476, 10641, 11, 1035, 358, 614, 9498, 311, 15651, 4518, 315, 2498, 30, 92, 314, 27989, 358, 614, 3881, 1246, 311, 4332, 279, 4680, 11, 476, 1035, 358, 2058, 387, 279, 1172, 825, 9963, 432, 30, 92, 314, 3036, 304, 429, 4445, 11, 358, 2666, 2176, 25195, 323, 264, 2632, 12421, 2293, 901, 20840, 369, 279, 23665, 11, 12421, 369, 279, 73940, 429, 3697, 448, 432, 13, 92, 314, 3983, 358, 4249, 537, 10161, 369, 56943, 13, 358, 4249, 10161, 25, 1128, 1558, 432, 3076, 311, 3063, 705, 438, 279, 1172, 1682, 304, 264, 2997, 429, 15803, 498, 2238, 1753, 311, 1077, 498, 728, 30, 92, 314, 3036, 1246, 653, 498, 1936, 264, 2272, 979, 279, 1172, 1697, 498, 3982, 3512, 1030, 311, 17188, 389, 374, 6133, 30, 92, 314, 785, 4226, 4436, 1405, 304, 279, 3267, 43503, 748, 304, 279, 11340, 11, 304, 279, 1616, 358, 1431, 5157, 311, 387, 7484, 11, 537, 1576, 358, 614, 311, 11, 714, 1576, 358, 1366, 311, 13, 92, 314, 3036, 429, 11, 358, 1744, 11, 374, 279, 1931, 17755, 13, 92, 314, 2623, 429, 358, 4249, 7484, 37442, 429, 358, 4249, 3322, 13, 92, 151645]
+    },
+    "b": {
+      "text": "I turned thirty-five this year, and like the last three birthdays, I celebrated alone—just me, a takeout container, and a half-finished book on the couch. (The silence wasn’t empty; it was full of things I’d learned to carry: the weight of my parents’ hopes, the unspoken expectation that I’d be the one to fix everything when they were gone. [And yet, I never asked to be the keeper of their legacy—only child, only witness, only answer. {I’d rehearsed conversations with them in my head for years, but never once said aloud: “I’m tired.”}]) (I remember one quiet dinner, years ago, when my father asked me about my job, and I gave a rehearsed answer—polite, polished, perfect. [He didn’t smile, but he nodded, and in that moment, I realized he wasn’t asking for details; he was asking for proof I was still holding it together. {And I was—because I had to be.}] (The truth was, I didn’t know how to say I was afraid, or that I missed having someone to share the burden with.)) (Parentheses, brackets, braces—layers of meaning I’d built to protect myself, to make sure no one saw the cracks. {But the cracks were where the light got in.}) (And maybe that’s the real lesson: being an only child doesn’t mean you’re alone—it means you learn to be with yourself, even when it hurts. [Because the weight of expectation, the quiet dinners, the solitary birthdays—they don’t break you. They teach you how to carry.])",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "b67cf5f8a42672fcbe1452bdcd4f4e7ad12fb75f780fcd61b6992f52505b37c5",
+      "token_ids_sha256": "5eb3bb07883e0130e36fa5e9be53c44a2857a9180b7d228e5fa6d366e4f68e28",
+      "token_ids": [40, 6519, 26127, 35299, 419, 1042, 11, 323, 1075, 279, 1537, 2326, 91850, 11, 358, 27185, 7484, 2293, 4250, 752, 11, 264, 1896, 411, 5476, 11, 323, 264, 4279, 2220, 24657, 2311, 389, 279, 26148, 13, 320, 785, 21162, 5710, 1405, 4287, 26, 432, 572, 2480, 315, 2513, 358, 6925, 9498, 311, 6777, 25, 279, 4680, 315, 847, 6562, 527, 16005, 11, 279, 650, 51758, 30193, 429, 358, 6925, 387, 279, 825, 311, 5046, 4297, 979, 807, 1033, 8048, 13, 508, 3036, 3602, 11, 358, 2581, 4588, 311, 387, 279, 53416, 315, 862, 19588, 2293, 3243, 1682, 11, 1172, 11298, 11, 1172, 4226, 13, 314, 40, 6925, 47206, 18112, 20959, 448, 1105, 304, 847, 1968, 369, 1635, 11, 714, 2581, 3055, 1053, 70411, 25, 1036, 40, 4249, 19227, 1987, 92, 2467, 320, 40, 6099, 825, 11340, 13856, 11, 1635, 4134, 11, 979, 847, 6981, 4588, 752, 911, 847, 2618, 11, 323, 358, 6551, 264, 47206, 18112, 4226, 2293, 9896, 632, 11, 43361, 11, 4727, 13, 508, 1519, 3207, 1405, 15289, 11, 714, 566, 34965, 11, 323, 304, 429, 4445, 11, 358, 15043, 566, 5710, 1405, 10161, 369, 3565, 26, 566, 572, 10161, 369, 11064, 358, 572, 2058, 9963, 432, 3786, 13, 314, 3036, 358, 572, 2293, 27653, 358, 1030, 311, 387, 13, 25439, 320, 785, 8046, 572, 11, 358, 3207, 1405, 1414, 1246, 311, 1977, 358, 572, 16575, 11, 476, 429, 358, 13628, 3432, 4325, 311, 4332, 279, 22305, 448, 13, 593, 320, 83997, 38322, 11, 38929, 11, 59191, 2293, 44198, 315, 7290, 358, 6925, 5798, 311, 6016, 7037, 11, 311, 1281, 2704, 902, 825, 5485, 279, 44863, 13, 314, 3983, 279, 44863, 1033, 1380, 279, 3100, 2684, 304, 13, 5410, 320, 3036, 7196, 429, 748, 279, 1931, 17755, 25, 1660, 458, 1172, 1682, 3171, 1405, 3076, 498, 3129, 7484, 43503, 3363, 498, 3960, 311, 387, 448, 6133, 11, 1496, 979, 432, 43064, 13, 508, 17949, 279, 4680, 315, 30193, 11, 279, 11340, 73313, 11, 279, 57129, 91850, 70101, 1513, 1405, 1438, 498, 13, 2379, 4538, 498, 1246, 311, 6777, 13, 2467, 151645]
+    }
+  },
+  "prompt_token_sha256": "73669b537fd9948c7abf9caab2f46b18e9b7cb71032b2e95e06b17f9d2fecc1d",
+  "prompt_token_ids": [151644, 872, 198, 7985, 264, 14311, 8482, 279, 2701, 13, 4320, 944, 990, 6396, 722, 4128, 323, 1992, 279, 6604, 304, 1156, 1697, 14, 83183, 2578, 2924, 57129, 91850, 429, 26351, 1119, 25709, 389, 656, 5504, 742, 681, 11, 11340, 73313, 429, 3010, 3550, 369, 5538, 45579, 26363, 11, 323, 279, 14851, 48703, 315, 279, 4680, 315, 15331, 2997, 16665, 7484, 13, 1096, 3832, 374, 5802, 23966, 311, 43963, 1246, 279, 1172, 1682, 3139, 20816, 458, 3842, 594, 35621, 389, 98444, 11, 23665, 11, 323, 2997, 29195, 13, 362, 1376, 3405, 1231, 387, 25, 758, 1128, 5510, 1558, 1660, 458, 1172, 1682, 10173, 825, 594, 5486, 311, 2272, 594, 11513, 323, 11871, 30, 220, 38905, 73975, 320, 437, 508, 1323, 18382, 314, 437, 59191, 92, 2467, 518, 3245, 220, 20, 5866, 5538, 13, 151645, 198, 151644, 77091, 198]
+}

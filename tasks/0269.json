@@ -1,0 +1,92 @@
+{
+  "task_id": 269,
+  "prompt": "Write a paragraph using words that contain only three types of vowels. what is most beautiful on life?",
+  "instructions": [
+    {
+      "id": "words:vowel",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 1.8204270839923993,
+      "started_at": "2026-12-11T22:00:53.491023+00:00",
+      "finished_at": "2026-12-11T22:00:55.311590+00:00",
+      "source_receipt_sha256": "9810d482bd2ee595a15f9126727108157f8598c9e95652fdeb7b5bd8d03996ba"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 1.768255750008393,
+      "started_at": "2026-12-11T23:21:50.358764+00:00",
+      "finished_at": "2026-12-11T23:21:52.127118+00:00",
+      "source_receipt_sha256": "f4057117bd6f3a1b79fe562b08b2f8000f9bf63ba71947a2e3d08e96ef8d8536"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 2.025846417003777,
+      "started_at": "2026-12-11T23:40:42.047265+00:00",
+      "finished_at": "2026-12-11T23:40:44.073297+00:00",
+      "source_receipt_sha256": "6ac7687ee601de88394492e2f68c39e4e5b85f2b6070067dfb7c3662e520d288"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 6.704131058999337,
+      "started_at": "2026-12-11T22:08:08.583631+00:00",
+      "finished_at": "2026-12-11T22:08:15.287859+00:00",
+      "source_receipt_sha256": "b7dc959bf2def8ef57ac648d4d38ab938b1fee04667feaf2dd7174a21a50559c"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 6.730654197046533,
+      "started_at": "2026-12-11T23:29:16.428133+00:00",
+      "finished_at": "2026-12-11T23:29:23.158898+00:00",
+      "source_receipt_sha256": "98eba53620fe18a1b25f0e1f391326e7ab915f3e216d361b566ef5dd80a3abd8"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 6.710447577992454,
+      "started_at": "2026-12-12T00:12:11.817671+00:00",
+      "finished_at": "2026-12-12T00:12:18.528223+00:00",
+      "source_receipt_sha256": "54f50848c4491ee281fcf2e40ce0606a915688cb5965c3172f55303e12b23ffc"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "Life’s most beautiful sight? A quiet dawn, soft light, gold hue, calm sky, pure air, gentle breeze, warm sun, clear stream, green tree, bright bird, sweet song, kind heart, true friend, peaceful mind, deep joy, simple grace—each moment, a gift, a spark, a dream, a truth, a peace.  \n\n*(Vowels used: a, e, i — only three types.)*",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "dc9b744dab9c188ac7a8e2d1337a3f9866a5f1a624ddeaa9310cf6918748c353",
+      "token_ids_sha256": "3e206e2ef3870e96fabbbb2578c742b98def57c387a092f3ea70830aeeffbc83",
+      "token_ids": [25749, 748, 1429, 6233, 13929, 30, 362, 11340, 38393, 11, 8413, 3100, 11, 6623, 39040, 11, 19300, 12884, 11, 10526, 3720, 11, 21700, 45285, 11, 8205, 7015, 11, 2797, 4269, 11, 6176, 4916, 11, 9906, 11958, 11, 10226, 5492, 11, 3093, 4746, 11, 830, 4238, 11, 25650, 3971, 11, 5538, 15888, 11, 4285, 20839, 2293, 9547, 4445, 11, 264, 8189, 11, 264, 15186, 11, 264, 7904, 11, 264, 8046, 11, 264, 8919, 13, 18611, 6599, 53, 363, 2010, 1483, 25, 264, 11, 384, 11, 600, 1959, 1172, 2326, 4494, 13, 4806, 151645]
+    },
+    "b": {
+      "text": "Life’s truest beauty lies in small, quiet moments—sunlight through leaves, a child’s laugh, a hand held in trust. These simple joys, pure and real, reveal what matters most: connection, peace, and presence. In nature’s calm, in kindness shared, in love that grows without demand, we find the heart of life. Beauty isn’t loud; it’s gentle, deep, and ever-present.  \n\n*(Vowels used: a, e, i — only three types.)*",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "8f6119d34c3b1665096e6bdcc1bfb81d310282d8cd0229297e5943fdf36eb516",
+      "token_ids_sha256": "480a1692de6c7e4900150ecffe1bd4e87dd2ae670d6b29bd96cfe12ebf26ebfe",
+      "token_ids": [25749, 748, 830, 267, 13143, 15448, 304, 2613, 11, 11340, 13943, 2293, 39519, 4145, 1526, 10901, 11, 264, 1682, 748, 12550, 11, 264, 1424, 5644, 304, 6950, 13, 4220, 4285, 93798, 11, 10526, 323, 1931, 11, 16400, 1128, 12850, 1429, 25, 3633, 11, 8919, 11, 323, 9362, 13, 758, 6993, 748, 19300, 11, 304, 44872, 6094, 11, 304, 2948, 429, 27715, 2041, 7479, 11, 582, 1477, 279, 4746, 315, 2272, 13, 30585, 4436, 1405, 17361, 26, 432, 748, 21700, 11, 5538, 11, 323, 3512, 48024, 13, 18611, 6599, 53, 363, 2010, 1483, 25, 264, 11, 384, 11, 600, 1959, 1172, 2326, 4494, 13, 4806, 151645]
+    }
+  },
+  "prompt_token_sha256": "404ff96b20b32a552819d796c0c63a620ea51a133c53fd102caeffca5fa4b959",
+  "prompt_token_ids": [151644, 872, 198, 7985, 264, 14311, 1667, 4244, 429, 6644, 1172, 2326, 4494, 315, 78456, 13, 1128, 374, 1429, 6233, 389, 2272, 30, 151645, 198, 151644, 77091, 198]
+}

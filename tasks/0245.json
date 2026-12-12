@@ -1,0 +1,92 @@
+{
+  "task_id": 245,
+  "prompt": "Each paragraph of your response must end with the same word it started with, separate paragraphs with a newline.  Discuss how likely the predictions below are.  • Privacy will become a thing of the past. • By the early 2030s, we will be able to copy human consciousness to a computer. • Wireless Internet connection will be available anywhere on our planet. • All forms of transport will eventually become electric. • The effects of climate change will be irreversible. • Physical money (coins and notes) won't exist anymore. • Scientists will unlock the genetic secrets that could allow us to live for centuries, maybe forever.",
+  "instructions": [
+    {
+      "id": "words:paragraph_last_first",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 13.661656540993135,
+      "started_at": "2026-12-11T21:43:15.163713+00:00",
+      "finished_at": "2026-12-11T21:43:28.826828+00:00",
+      "source_receipt_sha256": "26b8421dea6c01e9b0b4bbf53a33b764edb4061f5ecad9ac0a67a6ca706ed62c"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 12.775519250018988,
+      "started_at": "2026-12-11T23:21:23.482793+00:00",
+      "finished_at": "2026-12-11T23:21:36.260501+00:00",
+      "source_receipt_sha256": "74752b304b0c0d6f0eb8f1486226c3cde27cba90482f18aaa2ceed1399957147"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 13.00444145797519,
+      "started_at": "2026-12-11T23:40:12.616820+00:00",
+      "finished_at": "2026-12-11T23:40:25.622788+00:00",
+      "source_receipt_sha256": "4b2b7011a89966cd63d571aa4f2e8c592988a2770f24cdb53c18b3abaf64f1e0"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 26.14736364223063,
+      "started_at": null,
+      "finished_at": null,
+      "source_receipt_sha256": "fca22c30696e67ab52be6517b532e134fe1607a3efff4496233bcbc23b4de829"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 26.076536603970453,
+      "started_at": "2026-12-11T23:27:59.226306+00:00",
+      "finished_at": "2026-12-11T23:28:25.303028+00:00",
+      "source_receipt_sha256": "1b4cf4ecbe11a311b4f5388669a8cbac91eef57012e87f21db8d42576fa9e532"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 25.08109852997586,
+      "started_at": "2026-12-12T00:10:55.877080+00:00",
+      "finished_at": "2026-12-12T00:11:20.958390+00:00",
+      "source_receipt_sha256": "c0fe54f7d265d7b5959e65479090ba68f2517c5f004d707ee9c1796d7ea825a3"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "Privacy will become a thing of the past. With the rapid expansion of surveillance technologies, data collection by corporations, and government monitoring, personal privacy is increasingly eroded. As artificial intelligence and facial recognition become more sophisticated, the ability to remain anonymous in public spaces diminishes. While some individuals and nations may push back with stronger privacy laws, the trend toward transparency and data sharing makes this prediction highly plausible. Privacy will become a thing of the past.\n\nBy the early 2030s, we will be able to copy human consciousness to a computer. While significant progress has been made in neuroscience and brain-computer interfaces, the complexity of human consciousness remains poorly understood. Current technology cannot map the full neural network of a human brain, let alone replicate subjective experience. Ethical, technical, and philosophical challenges remain substantial. Therefore, this prediction is speculative and unlikely to be realized by the early 2030s. By the early 2030s, we will be able to copy human consciousness to a computer.\n\nWireless Internet connection will be available anywhere on our planet. Advances in satellite internet, such as those by SpaceX’s Starlink, are already providing global coverage, even in remote regions. As low Earth orbit satellite constellations expand and infrastructure improves, universal connectivity becomes increasingly feasible. While challenges like cost, regulation, and maintenance persist, the trajectory points toward near-ubiquitous access. Wireless Internet connection will be available anywhere on our planet.\n\nAll forms of transport will eventually become electric. Electric vehicles are already gaining market share due to environmental concerns, technological improvements, and government incentives. Air, rail, and maritime transport are also undergoing electrification, with innovations in battery technology and hydrogen fuel cells. While some niche or long-haul applications may rely on alternative fuels, the shift toward electrification is inevitable. All forms of transport will eventually become electric.\n\nThe effects of climate change will be irreversible. Current greenhouse gas emissions are already causing long-term changes in global temperatures, sea levels, and weather patterns. Even if emissions were to stop today, the climate system would continue to respond for decades. Ice sheet melt, ocean acidification, and biodiversity loss are already underway and may not be reversible within human timescales. The damage done to ecosystems and climate stability suggests that the effects of climate change will be irreversible. The effects of climate change will be irreversible.\n\nPhysical money (coins and notes) won't exist anymore. Digital payment systems, central bank digital currencies (CBDCs), and mobile wallets are rapidly replacing cash in many countries. The convenience, security, and traceability of digital transactions make them increasingly attractive. While some populations may resist due to privacy concerns or lack of access, the trend toward cashless societies is strong. Physical money (coins and notes) won't exist anymore.\n\nScientists will unlock the genetic secrets that could allow us to live for centuries, maybe forever. Breakthroughs in gene editing, regenerative medicine, and aging research are promising, but aging is a complex process involving thousands of genes and biological systems. While life extension is possible in animals, human longevity beyond a few decades is still speculative. Ethical, social, and biological barriers remain significant. Therefore, while progress is likely, living for centuries or forever remains highly uncertain. Scientists will unlock the genetic secrets that could allow us to live for centuries, maybe forever.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "8afb25bc169c9ec48e536046bec4a3bb60dae8626e67606dd250a787bf8ca6ec",
+      "token_ids_sha256": "7115c7e1f32c93e9e1560a5dc277cbe4657318e28c06ade9cd707e2326a04c24",
+      "token_ids": [47832, 686, 3635, 264, 3166, 315, 279, 3267, 13, 3085, 279, 11048, 14461, 315, 21440, 14310, 11, 821, 4426, 553, 24346, 11, 323, 3033, 16558, 11, 4345, 12345, 374, 14756, 2714, 6737, 13, 1634, 20443, 11229, 323, 27800, 17843, 3635, 803, 26779, 11, 279, 5726, 311, 7146, 22151, 304, 584, 12621, 56060, 288, 13, 5976, 1045, 7775, 323, 16675, 1231, 4484, 1182, 448, 16245, 12345, 6872, 11, 279, 9149, 8841, 27231, 323, 821, 11560, 3643, 419, 19639, 7548, 49334, 13, 18874, 686, 3635, 264, 3166, 315, 279, 3267, 382, 1359, 279, 4124, 220, 17, 15, 18, 15, 82, 11, 582, 686, 387, 2952, 311, 2975, 3738, 24875, 311, 264, 6366, 13, 5976, 5089, 5098, 702, 1012, 1865, 304, 91948, 323, 8109, 11476, 11281, 24099, 11, 279, 23094, 315, 3738, 24875, 8458, 30455, 15985, 13, 9125, 5440, 4157, 2415, 279, 2480, 29728, 3922, 315, 264, 3738, 8109, 11, 1077, 7484, 45013, 43022, 3139, 13, 14356, 938, 11, 10916, 11, 323, 40803, 11513, 7146, 11924, 13, 15277, 11, 419, 19639, 374, 65736, 323, 17367, 311, 387, 15043, 553, 279, 4124, 220, 17, 15, 18, 15, 82, 13, 3216, 279, 4124, 220, 17, 15, 18, 15, 82, 11, 582, 686, 387, 2952, 311, 2975, 3738, 24875, 311, 264, 6366, 382, 37845, 1717, 8031, 3633, 686, 387, 2500, 12379, 389, 1039, 11580, 13, 90858, 304, 23210, 7602, 11, 1741, 438, 1846, 553, 61924, 748, 7679, 2080, 11, 525, 2669, 8241, 3644, 10191, 11, 1496, 304, 8699, 13604, 13, 1634, 3347, 9237, 26507, 23210, 733, 613, 804, 9225, 323, 13737, 34950, 11, 20178, 30257, 9044, 14756, 42203, 13, 5976, 11513, 1075, 2783, 11, 19256, 11, 323, 13404, 22334, 11, 279, 34682, 3501, 8841, 3143, 12, 392, 5011, 49755, 2615, 13, 33642, 8031, 3633, 686, 387, 2500, 12379, 389, 1039, 11580, 382, 2403, 7586, 315, 7557, 686, 9583, 3635, 9072, 13, 20598, 11474, 525, 2669, 29140, 3081, 4332, 4152, 311, 12158, 10520, 11, 29016, 18142, 11, 323, 3033, 35480, 13, 6553, 11, 13569, 11, 323, 57312, 7557, 525, 1083, 46297, 42806, 2404, 11, 448, 44945, 304, 11602, 5440, 323, 34684, 10416, 7761, 13, 5976, 1045, 34049, 476, 1293, 2832, 4943, 8357, 1231, 17188, 389, 10555, 39273, 11, 279, 6407, 8841, 42806, 2404, 374, 30252, 13, 2009, 7586, 315, 7557, 686, 9583, 3635, 9072, 382, 785, 6239, 315, 9977, 2297, 686, 387, 92194, 13, 9125, 36547, 6819, 20143, 525, 2669, 14381, 1293, 9663, 4344, 304, 3644, 19879, 11, 9396, 5866, 11, 323, 9104, 12624, 13, 7418, 421, 20143, 1033, 311, 2936, 3351, 11, 279, 9977, 1849, 1035, 3060, 311, 5889, 369, 10793, 13, 19939, 10834, 28999, 11, 17951, 13621, 2404, 11, 323, 72019, 4709, 525, 2669, 37099, 323, 1231, 537, 387, 80093, 2878, 3738, 3039, 30196, 13, 576, 5557, 2814, 311, 60851, 323, 9977, 19753, 13230, 429, 279, 6239, 315, 9977, 2297, 686, 387, 92194, 13, 576, 6239, 315, 9977, 2297, 686, 387, 92194, 382, 39253, 3220, 320, 29609, 323, 8388, 8, 2765, 944, 3000, 14584, 13, 14102, 8160, 5942, 11, 8622, 6073, 7377, 35602, 320, 12979, 5626, 82, 701, 323, 6371, 53308, 525, 18512, 24891, 8350, 304, 1657, 5837, 13, 576, 19132, 11, 4763, 11, 323, 11655, 2897, 315, 7377, 14131, 1281, 1105, 14756, 18879, 13, 5976, 1045, 21910, 1231, 22106, 4152, 311, 12345, 10520, 476, 6853, 315, 2615, 11, 279, 9149, 8841, 8350, 1717, 33675, 374, 3746, 13, 27379, 3220, 320, 29609, 323, 8388, 8, 2765, 944, 3000, 14584, 382, 71226, 686, 15055, 279, 18929, 23594, 429, 1410, 2138, 601, 311, 3887, 369, 23631, 11, 7196, 15683, 13, 15623, 19742, 82, 304, 14862, 15664, 11, 1217, 74889, 15712, 11, 323, 28984, 3412, 525, 25383, 11, 714, 28984, 374, 264, 6351, 1882, 15860, 9037, 315, 20727, 323, 23275, 5942, 13, 5976, 2272, 8894, 374, 3204, 304, 9898, 11, 3738, 57119, 7797, 264, 2421, 10793, 374, 2058, 65736, 13, 14356, 938, 11, 3590, 11, 323, 23275, 29640, 7146, 5089, 13, 15277, 11, 1393, 5098, 374, 4363, 11, 5382, 369, 23631, 476, 15683, 8458, 7548, 35118, 13, 56016, 686, 15055, 279, 18929, 23594, 429, 1410, 2138, 601, 311, 3887, 369, 23631, 11, 7196, 15683, 13, 151645]
+    },
+    "b": {
+      "text": "Privacy will become a thing of the past. While surveillance technologies and data collection are expanding rapidly, the growing public awareness and legal pushback suggest that privacy will not vanish entirely, though it may be significantly eroded. Privacy will become a thing of the past.\n\nBy the early 2030s, we will be able to copy human consciousness to a computer. Current neuroscience and artificial intelligence are far from understanding the full complexity of consciousness, let alone replicating it. While progress is being made, the timeline is overly optimistic. By the early 2030s, we will be able to copy human consciousness to a computer.\n\nWireless Internet connection will be available anywhere on our planet. Advances in satellite networks like Starlink are already extending connectivity to remote areas, and continued investment suggests near-global coverage is feasible. Wireless Internet connection will be available anywhere on our planet.\n\nAll forms of transport will eventually become electric. The shift toward electric vehicles is accelerating due to environmental concerns and technological improvements, though challenges remain in infrastructure and battery technology. All forms of transport will eventually become electric.\n\nThe effects of climate change will be irreversible. While some impacts like sea-level rise and species extinction may be permanent, aggressive mitigation and adaptation efforts could still prevent the worst outcomes. The effects of climate change will be irreversible.\n\nPhysical money (coins and notes) won't exist anymore. Digital payment systems are growing rapidly, and central bank digital currencies are being explored by many nations, but cash still holds value in many societies for privacy and accessibility. Physical money (coins and notes) won't exist anymore.\n\nScientists will unlock the genetic secrets that could allow us to live for centuries, maybe forever. While gene editing and regenerative medicine are promising, aging is a complex process involving many biological systems, and extending life significantly remains speculative. Scientists will unlock the genetic secrets that could allow us to live for centuries, maybe forever.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "f482583c49d0169ef07a2fc859b4e46665befce419a830de601278748a7293c6",
+      "token_ids_sha256": "f7fed1e3eeb2533b4d76a33713f05d6b8647b01fd442cbe7c3893965044ee720",
+      "token_ids": [47832, 686, 3635, 264, 3166, 315, 279, 3267, 13, 5976, 21440, 14310, 323, 821, 4426, 525, 23175, 18512, 11, 279, 7826, 584, 17526, 323, 5777, 4484, 1419, 4190, 429, 12345, 686, 537, 91127, 11368, 11, 3498, 432, 1231, 387, 11941, 2714, 6737, 13, 18874, 686, 3635, 264, 3166, 315, 279, 3267, 382, 1359, 279, 4124, 220, 17, 15, 18, 15, 82, 11, 582, 686, 387, 2952, 311, 2975, 3738, 24875, 311, 264, 6366, 13, 9125, 91948, 323, 20443, 11229, 525, 3041, 504, 8660, 279, 2480, 23094, 315, 24875, 11, 1077, 7484, 28541, 1095, 432, 13, 5976, 5098, 374, 1660, 1865, 11, 279, 24808, 374, 38432, 35936, 13, 3216, 279, 4124, 220, 17, 15, 18, 15, 82, 11, 582, 686, 387, 2952, 311, 2975, 3738, 24875, 311, 264, 6366, 382, 37845, 1717, 8031, 3633, 686, 387, 2500, 12379, 389, 1039, 11580, 13, 90858, 304, 23210, 14155, 1075, 7679, 2080, 525, 2669, 32359, 30257, 311, 8699, 5671, 11, 323, 8570, 9162, 13230, 3143, 73319, 10191, 374, 42203, 13, 33642, 8031, 3633, 686, 387, 2500, 12379, 389, 1039, 11580, 382, 2403, 7586, 315, 7557, 686, 9583, 3635, 9072, 13, 576, 6407, 8841, 9072, 11474, 374, 68641, 4152, 311, 12158, 10520, 323, 29016, 18142, 11, 3498, 11513, 7146, 304, 13737, 323, 11602, 5440, 13, 2009, 7586, 315, 7557, 686, 9583, 3635, 9072, 382, 785, 6239, 315, 9977, 2297, 686, 387, 92194, 13, 5976, 1045, 24905, 1075, 9396, 11591, 10000, 323, 9419, 51509, 1231, 387, 15330, 11, 19188, 65760, 323, 33085, 8869, 1410, 2058, 5358, 279, 11785, 19554, 13, 576, 6239, 315, 9977, 2297, 686, 387, 92194, 382, 39253, 3220, 320, 29609, 323, 8388, 8, 2765, 944, 3000, 14584, 13, 14102, 8160, 5942, 525, 7826, 18512, 11, 323, 8622, 6073, 7377, 35602, 525, 1660, 35031, 553, 1657, 16675, 11, 714, 8350, 2058, 9982, 897, 304, 1657, 33675, 369, 12345, 323, 39700, 13, 27379, 3220, 320, 29609, 323, 8388, 8, 2765, 944, 3000, 14584, 382, 71226, 686, 15055, 279, 18929, 23594, 429, 1410, 2138, 601, 311, 3887, 369, 23631, 11, 7196, 15683, 13, 5976, 14862, 15664, 323, 1217, 74889, 15712, 525, 25383, 11, 28984, 374, 264, 6351, 1882, 15860, 1657, 23275, 5942, 11, 323, 32359, 2272, 11941, 8458, 65736, 13, 56016, 686, 15055, 279, 18929, 23594, 429, 1410, 2138, 601, 311, 3887, 369, 23631, 11, 7196, 15683, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "b35b35c33d6fdc4269ad09a4be5531f86f471fba9e064ea3db7742d4e9195689",
+  "prompt_token_ids": [151644, 872, 198, 4854, 14311, 315, 697, 2033, 1969, 835, 448, 279, 1852, 3409, 432, 3855, 448, 11, 8651, 42643, 448, 264, 39027, 13, 220, 65279, 1246, 4363, 279, 19898, 3685, 525, 13, 220, 7288, 18874, 686, 3635, 264, 3166, 315, 279, 3267, 13, 7288, 3216, 279, 4124, 220, 17, 15, 18, 15, 82, 11, 582, 686, 387, 2952, 311, 2975, 3738, 24875, 311, 264, 6366, 13, 7288, 33642, 8031, 3633, 686, 387, 2500, 12379, 389, 1039, 11580, 13, 7288, 2009, 7586, 315, 7557, 686, 9583, 3635, 9072, 13, 7288, 576, 6239, 315, 9977, 2297, 686, 387, 92194, 13, 7288, 27379, 3220, 320, 29609, 323, 8388, 8, 2765, 944, 3000, 14584, 13, 7288, 56016, 686, 15055, 279, 18929, 23594, 429, 1410, 2138, 601, 311, 3887, 369, 23631, 11, 7196, 15683, 13, 151645, 198, 151644, 77091, 198]
+}

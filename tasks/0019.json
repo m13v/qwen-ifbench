@@ -1,0 +1,94 @@
+{
+  "task_id": 19,
+  "prompt": "Include exactly 13 numbers in the response. In the context of a hypothetical, write the jacket blurb for a thriller where a modern day operative of the FBI, ends up back in the early 1960's having to use her knowledge of \"future\" forensics to leave clues to enable her modern colleagues to catch a time-hopping serial-killer, before he dies.",
+  "instructions": [
+    {
+      "id": "count:numbers",
+      "kwargs": {
+        "N": 13.0
+      }
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 8.273044249974191,
+      "started_at": "2026-12-11T22:09:06.010576+00:00",
+      "finished_at": "2026-12-11T22:09:14.283984+00:00",
+      "source_receipt_sha256": "642d950210b18e03f3d26102912d321d15419544691b52c7ec55feb195bd5282"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 10.436349915980827,
+      "started_at": "2026-12-11T23:31:09.170353+00:00",
+      "finished_at": "2026-12-11T23:31:19.607139+00:00",
+      "source_receipt_sha256": "654dd04012e53ac751e4fa6ff7410ee18fbdd0e76d9db306f98b69c44b94309a"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 7.875398250005674,
+      "started_at": "2026-12-11T23:49:13.944579+00:00",
+      "finished_at": "2026-12-11T23:49:21.820302+00:00",
+      "source_receipt_sha256": "c4bcd77ff7529444399d7d9d3d794f26aa1ce5e1f66909567a4b7aed1f74ae59"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 24.965156089048833,
+      "started_at": "2026-12-11T22:26:57.134017+00:00",
+      "finished_at": "2026-12-11T22:27:22.099299+00:00",
+      "source_receipt_sha256": "30137b6e88743d0ce4657643f1694d79ebf60ecc3c33d93debaadf5fd0d37de3"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 25.025949843926355,
+      "started_at": "2026-12-11T23:48:31.185154+00:00",
+      "finished_at": "2026-12-11T23:48:56.211238+00:00",
+      "source_receipt_sha256": "6b5f38420a951447c79be10b5c736e9f9228757bf3f4aeec4ec54fc89ed0fb06"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 24.921142373001203,
+      "started_at": "2026-12-12T00:30:58.936627+00:00",
+      "finished_at": "2026-12-12T00:31:23.857877+00:00",
+      "source_receipt_sha256": "f2bd2b6179b3096fc7f78ba52132fe521e555def7c73aa048af469c26304f28b"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "**Jacket Blurb:**\n\nWhen FBI Special Agent Mara Voss is pulled through a temporal rift during a routine raid on a black-market antiquities ring, she awakens in 1963—dressed in a 1960s dress, armed with a .38 revolver, and utterly alone. The world is unfamiliar: no smartphones, no DNA databases, no digital forensics. But Mara has something no one else in this era possesses: knowledge of the future.  \n\nShe soon learns she’s not the only one out of time. A serial killer—known only as \"The Chronos\" in fragmented FBI case files—has been leaping across decades, murdering victims with precision and leaving behind cryptic, anachronistic clues. And Mara realizes with chilling certainty: *she’s the next target.*  \n\nTo survive, she must use her future knowledge to plant subtle, time-locked evidence—microscopic fiber samples, encrypted messages in vintage newspapers, GPS coordinates hidden in radio static—so that her future self, and the FBI’s elite Time-Intervention Unit, can track him down. But every clue risks altering history. Every decision could erase her own existence.  \n\nWith only 13 days to live—and 13 critical clues to leave—Mara races against time, her own timeline, and a killer who knows more about the future than she does.  \n\n**13 clues. 13 days. 13 seconds between life and oblivion.**  \n\n*Can she save the future by rewriting the past?*",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "7649dffefb6c8aff7fc792e8e5026a5df2db42552257fe6238a9707596d8e9a6",
+      "token_ids_sha256": "6415eb6164cb65df13c269dd3b9db091ae83b95ff6bcd4ef1661489082f81b2b",
+      "token_ids": [334, 41, 5709, 2502, 9048, 25, 56177, 4498, 13839, 9785, 20713, 85504, 647, 3662, 374, 13238, 1526, 264, 35915, 77157, 2337, 264, 14021, 24797, 389, 264, 3691, 47731, 60286, 1361, 10058, 11, 1340, 1360, 70737, 304, 220, 16, 24, 21, 18, 2293, 67, 14378, 304, 264, 220, 16, 24, 21, 15, 82, 8511, 11, 17445, 448, 264, 659, 18, 23, 97798, 11, 323, 37531, 7484, 13, 576, 1879, 374, 49283, 25, 902, 35022, 11, 902, 15552, 31806, 11, 902, 7377, 2241, 4412, 1211, 13, 1988, 85504, 702, 2494, 902, 825, 770, 304, 419, 11385, 49226, 25, 6540, 315, 279, 3853, 13, 18611, 7941, 5135, 46210, 1340, 748, 537, 279, 1172, 825, 700, 315, 882, 13, 362, 6146, 24518, 2293, 5278, 1172, 438, 330, 785, 25481, 436, 1, 304, 86095, 13839, 1142, 3542, 2293, 4648, 1012, 512, 14216, 3941, 10793, 11, 79927, 12415, 448, 16052, 323, 9380, 4815, 14436, 292, 11, 458, 610, 2248, 4532, 42675, 13, 1597, 85504, 51594, 448, 61624, 43643, 25, 353, 31058, 748, 279, 1790, 2169, 4908, 18611, 1249, 17697, 11, 1340, 1969, 990, 1059, 3853, 6540, 311, 6008, 26447, 11, 882, 12, 24633, 5904, 2293, 40443, 57410, 23788, 10469, 11, 24455, 6605, 304, 23790, 31494, 11, 23344, 13934, 8177, 304, 8887, 1099, 2293, 704, 429, 1059, 3853, 656, 11, 323, 279, 13839, 748, 20685, 4120, 12, 1072, 46598, 7954, 11, 646, 3754, 1435, 1495, 13, 1988, 1449, 29989, 15276, 59823, 3840, 13, 7209, 5480, 1410, 35988, 1059, 1828, 13885, 13, 18611, 2354, 1172, 220, 16, 18, 2849, 311, 3887, 16804, 220, 16, 18, 9023, 42675, 311, 5274, 2293, 44, 5059, 20588, 2348, 882, 11, 1059, 1828, 24808, 11, 323, 264, 24518, 879, 8788, 803, 911, 279, 3853, 1091, 1340, 1558, 13, 18611, 334, 16, 18, 42675, 13, 220, 16, 18, 2849, 13, 220, 16, 18, 6486, 1948, 2272, 323, 66005, 290, 13, 334, 18611, 9, 6713, 1340, 3581, 279, 3853, 553, 94445, 279, 3267, 30, 9, 151645]
+    },
+    "b": {
+      "text": "**Jacket Blurb:**\n\nWhen FBI Special Agent Mara Voss is pulled through a temporal rift during a routine raid on a black-market antiquities ring, she awakens in 1963—dressed in a 1960s dress, armed with a 1960s pistol, and utterly alone. The world is unfamiliar: no smartphones, no DNA databases, no digital trails. But she’s not just stranded—she’s a target. A serial killer known only as *The Chronos* has been leaping through time, murdering victims across decades, leaving behind cryptic clues that only someone from the future could decipher.  \n\nNow, Mara must survive in a world where her knowledge of future forensics—DNA profiling, digital fingerprinting, behavioral analytics—is both her greatest weapon and her deadliest liability. With no way to return, she begins embedding subtle, anachronistic clues in crime scenes: a microfiber strand from a 2024 lab coat, a QR code etched into a cigarette butt, a timestamped audio file hidden in a vinyl record. Each clue is a breadcrumb, a message to her future self—*and to the team that will one day follow*.  \n\nBut The Chronos is not just a killer—he’s a time traveler with a personal vendetta, and he knows she’s coming. As the timeline fractures, Mara races to outwit him before he erases her existence. The clock is ticking. The evidence is scattered across time. And only 13 clues—each a piece of a puzzle only she can see—can stop him.  \n\n**13 numbers. 13 clues. 13 seconds before the past becomes permanent.**  \n\n*“They said time travel was science fiction. They were wrong. And now, it’s the only thing standing between us and extinction.”*  \n\n—FBI Internal Memo, 2047",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "9ed12e9b1c05bfdfa7eb80502765985f951cf6010d1bf5ca4c8d777ef0a077ec",
+      "token_ids_sha256": "1e2a54d48bdecf8e04d5d77026e7d059d3438952d35871706cda101ab0448d84",
+      "token_ids": [334, 41, 5709, 2502, 9048, 25, 56177, 4498, 13839, 9785, 20713, 85504, 647, 3662, 374, 13238, 1526, 264, 35915, 77157, 2337, 264, 14021, 24797, 389, 264, 3691, 47731, 60286, 1361, 10058, 11, 1340, 1360, 70737, 304, 220, 16, 24, 21, 18, 2293, 67, 14378, 304, 264, 220, 16, 24, 21, 15, 82, 8511, 11, 17445, 448, 264, 220, 16, 24, 21, 15, 82, 39436, 11, 323, 37531, 7484, 13, 576, 1879, 374, 49283, 25, 902, 35022, 11, 902, 15552, 31806, 11, 902, 7377, 32865, 13, 1988, 1340, 748, 537, 1101, 62105, 2293, 31058, 748, 264, 2169, 13, 362, 6146, 24518, 3881, 1172, 438, 353, 785, 25481, 436, 9, 702, 1012, 512, 14216, 1526, 882, 11, 79927, 12415, 3941, 10793, 11, 9380, 4815, 14436, 292, 42675, 429, 1172, 4325, 504, 279, 3853, 1410, 74177, 13, 18611, 7039, 11, 85504, 1969, 17697, 304, 264, 1879, 1380, 1059, 6540, 315, 3853, 2241, 4412, 1211, 2293, 55320, 55086, 11, 7377, 42597, 287, 11, 35595, 27875, 54334, 2176, 1059, 12196, 10288, 323, 1059, 98369, 23414, 13, 3085, 902, 1616, 311, 470, 11, 1340, 12033, 39088, 26447, 11, 458, 610, 2248, 4532, 42675, 304, 9778, 16065, 25, 264, 8003, 82945, 41489, 504, 264, 220, 17, 15, 17, 19, 10072, 22875, 11, 264, 38699, 2038, 1842, 2397, 1119, 264, 35113, 29956, 11, 264, 11441, 291, 7699, 1034, 8177, 304, 264, 33449, 3255, 13, 8886, 29989, 374, 264, 76815, 11, 264, 1943, 311, 1059, 3853, 656, 2293, 9, 437, 311, 279, 2083, 429, 686, 825, 1899, 1795, 19922, 18611, 3983, 576, 25481, 436, 374, 537, 1101, 264, 24518, 75829, 748, 264, 882, 62765, 448, 264, 4345, 18672, 26527, 11, 323, 566, 8788, 1340, 748, 5001, 13, 1634, 279, 24808, 77232, 11, 85504, 20588, 311, 700, 88519, 1435, 1573, 566, 2714, 2264, 1059, 13885, 13, 576, 8866, 374, 82337, 13, 576, 5904, 374, 36967, 3941, 882, 13, 1597, 1172, 220, 16, 18, 42675, 2293, 9547, 264, 6573, 315, 264, 24626, 1172, 1340, 646, 1490, 2293, 4814, 2936, 1435, 13, 18611, 334, 16, 18, 5109, 13, 220, 16, 18, 42675, 13, 220, 16, 18, 6486, 1573, 279, 3267, 9044, 15330, 13, 334, 18611, 9, 2073, 6865, 1053, 882, 5821, 572, 8038, 16989, 13, 2379, 1033, 4969, 13, 1597, 1431, 11, 432, 748, 279, 1172, 3166, 11259, 1948, 601, 323, 51509, 1987, 9, 18611, 2293, 37, 8598, 15412, 56201, 11, 220, 17, 15, 19, 22, 151645]
+    }
+  },
+  "prompt_token_sha256": "b9adccc8c5c7f2ebe4efb870fb757764c170a1d1617044381cf8341cafcef5b5",
+  "prompt_token_ids": [151644, 872, 198, 22283, 6896, 220, 16, 18, 5109, 304, 279, 2033, 13, 758, 279, 2266, 315, 264, 58059, 11, 3270, 279, 26208, 1501, 9048, 369, 264, 53361, 1380, 264, 6481, 1899, 63785, 315, 279, 13839, 11, 10335, 705, 1182, 304, 279, 4124, 220, 16, 24, 21, 15, 594, 3432, 311, 990, 1059, 6540, 315, 330, 21055, 1, 2241, 4412, 1211, 311, 5274, 42675, 311, 7283, 1059, 6481, 17639, 311, 2287, 264, 882, 2832, 7008, 6146, 12, 72078, 11, 1573, 566, 8725, 13, 151645, 198, 151644, 77091, 198]
+}

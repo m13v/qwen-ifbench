@@ -1,0 +1,234 @@
+{
+  "experiment": "Qwen on IFBench: Apple M4 Max and NVIDIA A100",
+  "date": "2026-12-11",
+  "model": {
+    "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "revision": "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
+    "checkpoint": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/tree/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe",
+    "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "weight_files": {
+      "model-00001-of-00016.safetensors": {
+        "bytes": 3998893112,
+        "sha256": "afe775cbdefb257e1bf1d8551fb930bd4b78d74da0b10bbb651f6b6a6f67c325"
+      },
+      "model-00002-of-00016.safetensors": {
+        "bytes": 3999974192,
+        "sha256": "c0eefe9ed74050f4144fcb1b614c6915462e756b6673a9cca67f446b00c3434f"
+      },
+      "model-00003-of-00016.safetensors": {
+        "bytes": 3997360832,
+        "sha256": "18ebd81e648667b1513786fc75886044e8ccb06b04562a35cbea59a41e4bcbbf"
+      },
+      "model-00004-of-00016.safetensors": {
+        "bytes": 3999975056,
+        "sha256": "5df2f491c8c96651963a0d84db89d7647febc0e5f4f96cc67c2edac2d4a731b2"
+      },
+      "model-00005-of-00016.safetensors": {
+        "bytes": 3999975400,
+        "sha256": "276477e938cd0de42c967faa7c10bc03a1a4b3e82135d5e17469152d0dd5374e"
+      },
+      "model-00006-of-00016.safetensors": {
+        "bytes": 3999975400,
+        "sha256": "ac03cec889c40085113ddcb8f73216a157e7b83f06bb37aaf6a4699b84fa4abe"
+      },
+      "model-00007-of-00016.safetensors": {
+        "bytes": 3999975472,
+        "sha256": "382aee85a70fccca2bde6043a0aefc16f3fd2e87e2a8d1ccf1eba442f7a98e92"
+      },
+      "model-00008-of-00016.safetensors": {
+        "bytes": 3997362064,
+        "sha256": "effec719bf78d74170f294d94f1240b8f6f30c5402a04a3dc2cb42c8cdaa101a"
+      },
+      "model-00009-of-00016.safetensors": {
+        "bytes": 3999975408,
+        "sha256": "6f272f00be2100f34d3a0463fb6e66b106f015bbc9aaba02b1898a102938d7c1"
+      },
+      "model-00010-of-00016.safetensors": {
+        "bytes": 3999975400,
+        "sha256": "c2bc4101cde6b7c9dda36bbdff815c2ff19541d7732e94d306d87a0806c133b3"
+      },
+      "model-00011-of-00016.safetensors": {
+        "bytes": 3999975408,
+        "sha256": "adb34c5b4c1e4c85527218638c246181ffb7763ed033c0f3d09f5242e7022712"
+      },
+      "model-00012-of-00016.safetensors": {
+        "bytes": 3987924896,
+        "sha256": "d4276b408eca9c249fd317f725074e9a443107ca6cfd518d5cea3911f1cefce2"
+      },
+      "model-00013-of-00016.safetensors": {
+        "bytes": 3999975088,
+        "sha256": "c7070b4e079477665f2a6f5a26704bdcbd757afa4b7edc3d628128abe9157c51"
+      },
+      "model-00014-of-00016.safetensors": {
+        "bytes": 3999975400,
+        "sha256": "c50e816929903e80e9e6ca4d6eec3b643a50478e61407495fbc10f3c999b0fd5"
+      },
+      "model-00015-of-00016.safetensors": {
+        "bytes": 3999975400,
+        "sha256": "5351255875a9b79507db1357e61f109ec880fd3e4a2000d5f7c51494aa77d288"
+      },
+      "model-00016-of-00016.safetensors": {
+        "bytes": 1085307128,
+        "sha256": "fa5623e55641935f938894cc91090732452ef22da12596e857c8dff4fa71627b"
+      }
+    }
+  },
+  "benchmark": {
+    "name": "Ai2 IFBench",
+    "split": "held-out (300 prompts)",
+    "revision": "36e538d6c7fd293a810c662db36f2e359f87855d",
+    "upstream": "https://github.com/allenai/IFBench/tree/36e538d6c7fd293a810c662db36f2e359f87855d",
+    "prompt_data_license": "ODC-BY-1.0",
+    "strict_grading": "Pass if every checked instruction passes. Stored instruction arguments omit unused null values."
+  },
+  "selection": {
+    "seed": 106,
+    "method": "Python random.Random(seed).sample(range(300), 60), in draw order",
+    "task_ids": [245, 8, 284, 269, 243, 29, 132, 32, 96, 252, 186, 223, 230, 144, 114, 239, 142, 247, 70, 92, 140, 251, 179, 38, 147, 178, 169, 91, 71, 221, 43, 19, 47, 164, 51, 93, 191, 226, 283, 158, 128, 254, 228, 217, 122, 78, 72, 104, 79, 125, 289, 109, 67, 161, 137, 182, 281, 231, 274, 196]
+  },
+  "settings": {
+    "weight_dtype": "bfloat16",
+    "adapter": null,
+    "batch_size": 1,
+    "decoding": "greedy",
+    "max_new_tokens": 2048,
+    "eos_token_ids": [151645, 151643],
+    "prompt_prefix": "<|im_start|>user\n",
+    "prompt_suffix": "<|im_end|>\n<|im_start|>assistant\n"
+  },
+  "platforms": {
+    "mac": {
+      "gpu": "Apple M4 Max",
+      "architecture": "arm64",
+      "macos": "26.6.2",
+      "runtime": {
+        "mlx": "0.32.5",
+        "mlx-lm": "0.31.0",
+        "mlx-metal": "0.32.5",
+        "tokenizers": "0.23.3"
+      },
+      "prefill": "whole original prompt in one forward; then one token per forward"
+    },
+    "a100": {
+      "provider": "Runpod",
+      "gpu_name": "NVIDIA A100-SXM4-80GB",
+      "torch": "2.8.0+cu128",
+      "cuda": "12.8",
+      "driver": "595.112.07",
+      "python": "3.12.3",
+      "transformers": "5.25.0",
+      "attention_implementation": "sdpa",
+      "repetitions_2_and_3": "Same physical GPU, separate model processes."
+    }
+  },
+  "exceptions": [
+    {
+      "platform": "a100",
+      "run": 1,
+      "task_id": 245,
+      "driver": "595.71.05",
+      "trial_timestamps": "Start and finish timestamps unavailable in the trial receipt; duration is measured."
+    }
+  ],
+  "counts": {
+    "tasks": 60,
+    "trials": 360,
+    "distinct_outputs": 117,
+    "text_changed": 57,
+    "grade_flips": 3,
+    "flip_task_ids": [72, 128, 243],
+    "pass_counts": {
+      "mac": [14, 14, 14],
+      "a100": [15, 15, 15]
+    },
+    "within_platform_text_changed_tasks": {
+      "mac": 0,
+      "a100": 0
+    },
+    "within_platform_grade_changed_tasks": {
+      "mac": 0,
+      "a100": 0
+    }
+  },
+  "paired_analysis": {
+    "weighting": "Equal weight per task, equal weight across all nine Mac/A100 run pairs or three within-platform pairs. The independent unit for prompt-level uncertainty is a task.",
+    "within_grade_disagreement": 0.0,
+    "cross_grade_disagreement": 0.05,
+    "a100_minus_mac_pass_fraction": 0.016666666666666666,
+    "paired_task_bootstrap_95_interval_for_a100_minus_mac": [
+      -0.03333333333333333,
+      0.06666666666666667
+    ],
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 106,
+    "task_direction_two_sided_exact_p": 1.0,
+    "identical_driver_sensitivity": {
+      "excluded_task_id": 245,
+      "tasks": 59,
+      "strict_flips": 3
+    }
+  },
+  "file_sha256": {
+    "tasks/0008.json": "48fc3df6fc5c3e6cc358783626bb266f93b84d3be563d961078f34f4059e76f9",
+    "tasks/0019.json": "797736e8d8bf17183d6b48b2abb948b4107025eaf6c6085de17d9062882a2331",
+    "tasks/0029.json": "4f39b85f88ae779a72b362ee26f52e6dfbe7f310a76abe52c9f31e15e57c6508",
+    "tasks/0032.json": "b41cbf04b578d82a40a01439ec5f2f6c03227dd0e337b9040ed8712fd5716c46",
+    "tasks/0038.json": "a5cacfad93d987608505a6f875d619f78b1ca200575096eb4068abfde6c8b02b",
+    "tasks/0043.json": "cc05a5d43d8740959cb9206103d5b24107350ca41ed2ae6f25a5ddadb0320967",
+    "tasks/0047.json": "3635c2c5b124b09d3fb435b922e3081362bfc5bf93cf60ec89f818b797b81494",
+    "tasks/0051.json": "f0c64636914ccd19fb5ca22dbce4586d2e48313428bcc99d2fa0b40dbc4bb0ea",
+    "tasks/0067.json": "59335c5d5ea826c7a367aff35d2895792ffbc7e769ae223d4a20ee7cbe1648fa",
+    "tasks/0070.json": "63181740a700859c85c5cf9a41a476c171fc0734d8a1e53fef4c3d02233d1385",
+    "tasks/0071.json": "4ac3bbf0565edac531ece8f31ffde1373c54520e279642ae6a006f0f7aaef9a5",
+    "tasks/0072.json": "f0df4d9d733f34f9fb28e8b0b983235ebb20ed06796dd811a1b401bf9319f57e",
+    "tasks/0078.json": "d85e99cac359f850065856f3a6ad13c114a64ff5d176ec3109111f58bf79d69a",
+    "tasks/0079.json": "244a4093d17380aafe530a5766e862e5dcb42089699bfa46c86a199176977ab9",
+    "tasks/0091.json": "f79a42d1524c1b01b42c94da6a0a29d982996e0df9a89fa02c03a0e8143d6edd",
+    "tasks/0092.json": "9fd37392771b37ed50cd5165fe26ece0e3b7e1ed5d901e0fd0015e2867d96879",
+    "tasks/0093.json": "a802e0ae9fbc4ed43f32b0fd8e3c25e67088542f1b4a0c157aa5dd23e59f0dd9",
+    "tasks/0096.json": "f98a8e0e211fb524c722850bced78a2cc5d1ebde01d80717301ed41e65677549",
+    "tasks/0104.json": "ab2fa652d4a1bcde86fe7ad28aa91da11a35ece60806b722a68a16855a624651",
+    "tasks/0109.json": "312235a1522199c9b8f281dc57d9e7c4083102d9eeb37832a3c2ba35df3b1594",
+    "tasks/0114.json": "87fe3efcc56ceb52b2979da7db5099a52b4314f22714ab607a88d5dc41efa331",
+    "tasks/0122.json": "b10078d5551575bb15d2fca5a902ae96e8e2d84dba3411792017fbc961e83757",
+    "tasks/0125.json": "b74ee362361f63a0754ea47795a117fdfbecdb02ba87117b67c285cd40ac03eb",
+    "tasks/0128.json": "0470534c086fc1a9180950a401785ae5a0b48221787e7c1300640857dda54d14",
+    "tasks/0132.json": "fbd4813b4911c8ddfb261104c42e6ce1d763eaf53dc3de8a5217ad8f940ebd94",
+    "tasks/0137.json": "c0329742ebc77cc0636978f7e855e7cefa52cf8719ee27998ab36deab8412863",
+    "tasks/0140.json": "7f9e94cc8857aa1cb1f706eb22dc11cb10043fd01f8eb7b4f290fa474ace3ffe",
+    "tasks/0142.json": "abb2988473f0f74bdc3337ef051e4c0c93c34d228723e7005e57bae1e14342af",
+    "tasks/0144.json": "cd2d27c09871b29bcab220fb3b08fa5da35705fccdd835d091655bf9e6b9fe6a",
+    "tasks/0147.json": "95ce9b29faea62fb110c77d213641c87e09495ddc9a592cf54fe1e6f352aa47c",
+    "tasks/0158.json": "cfc1a7fc830693469f72a30e3681fed4e712fe584c1131d565b955a377c6b8bf",
+    "tasks/0161.json": "8e0b5b37e3295457c216a092d8964a655ae716195d841a7ab8e106fea9f981d9",
+    "tasks/0164.json": "bd1cd7f6a5ae39de84737b8d0fb46b98eb5b259042f24e2591fbbbae63c63207",
+    "tasks/0169.json": "5ba7de5f2151385cb54021c0c9857b71e0139a4ba47f474f1999e051f064d53b",
+    "tasks/0178.json": "a83bdc9a07fcac08d380135794cf99ef5e9b7c6062efd71eea3a4ab6f01ece36",
+    "tasks/0179.json": "d304fb85deae881ed7ceceaf1090abcc56ebe00b73bf760abe039a534ae683c1",
+    "tasks/0182.json": "c457720508befb2824bcf987b11a678e9c6888f92bbd9cde73d83de0a2458d11",
+    "tasks/0186.json": "46c7f055d8f86b43bd400eee7573e354e7bc6df7f491354813b6246da78b799a",
+    "tasks/0191.json": "4c300e66bd7ec21a34df1dc436719c8c70e5c467f0b49f6c14f9fbbe128b5c0c",
+    "tasks/0196.json": "14e7055285809443367e808863d158b35e64802c3819f656d7a594174cbf42e7",
+    "tasks/0217.json": "aaf5e96c61e4c8e0a50bb3e7cfc0e731ee2d17f59cd7a30257d7f5128e307663",
+    "tasks/0221.json": "e1387df86e576576d0b358f136621cb8c9a2b8bbc3e75c6a7d7061c2c8e3470f",
+    "tasks/0223.json": "24541b46233ec86203b5800713bbda075012fd6cedcfecae793a14839595afe6",
+    "tasks/0226.json": "07c6967edefeedae8fbc6a083ff7e131e4447027c749ffd1ae3b058fe5bb7590",
+    "tasks/0228.json": "9382a158ff898d33a32aa8cd3860f72272f789ae4ddc6de6262f04766757ea47",
+    "tasks/0230.json": "5aa24b297bf1e86bc81178dc1bb90cae70fea1f535e12208e072aa4f19622459",
+    "tasks/0231.json": "9a2f3914d602ff6e212a235282338e1738e96463ea55d5899d903f08bd7d75cb",
+    "tasks/0239.json": "758663c6f3de309f91e1776f57c028592b8b2d9eaebe29435ecfd9d1026becfb",
+    "tasks/0243.json": "5d03e7fcf1f0f7a1f32b0fc8347c5acf5e674074de6ec49381072ef4a8c6656d",
+    "tasks/0245.json": "75c773060e16d63f3dc0e3d37ac287f18e2c58eeb4d338a9716029f12dfc48d9",
+    "tasks/0247.json": "219ad69eb223a851b434c8bff3aae7956104087a35805104c4c7629659246289",
+    "tasks/0251.json": "5ad3ad87e4bca4c505deaee7d44c6cec0881e76fd6d80e0d54a583d54e01bbff",
+    "tasks/0252.json": "fcb082877ca6a8d7af8cda9bc6236357f9aaa63e99f348bbeb7f6e52a582d5ad",
+    "tasks/0254.json": "0cafa5c967b83f3820feda6a6dc3cb5db5530419492956dfacdbac69f13beecc",
+    "tasks/0269.json": "1ec8b9b6199d1aa13f3a73a69de231da1b866b861e7a6c0388e6b62300896437",
+    "tasks/0274.json": "41f6b50300a3bf76abd5dca5987b07e49a35e8be8a3fedf018a4967028fb6511",
+    "tasks/0281.json": "6220c3b840efe3ef1952ac98d438a5c8cd05ac705ed67b73a1cb9e7712c9e880",
+    "tasks/0283.json": "4bef2f9317262b84f255d8e7da31f382b229195c85f60e1a525c161fccd95a99",
+    "tasks/0284.json": "9f2d4eaa3f7c5fd3e39209ce31c4ba96963e9d57dfb4db73899a5ed83fcf57a5",
+    "tasks/0289.json": "b91b8e2f14b80a105b9d6a0e18d01d0100d0b4b7b4cee2737eea99fcb6d63ae1",
+    "results.csv": "ffb1ac2a8bb37379f3109baecfadc34e177dcb64d67ab8950e1b4474fc2eccc4"
+  }
+}

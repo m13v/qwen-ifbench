@@ -1,0 +1,83 @@
+{
+  "task_id": 104,
+  "prompt": "Answer with one of the following options: a), b), c), d). Do not give any explanation. Automatic speech recognition (ASR) aims to convert speech signals to text sequences. The performance of an ASR system is measured in terms of the word error rate (WER) which comprises three types of recognition errors except          A.         Substitution          B.         Insertion          C.         Negation          D.         Deletion",
+  "instructions": [
+    {
+      "id": "format:options",
+      "kwargs": {
+        "options": "a), b), c), d)"
+      }
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 0.1980794999981299,
+      "started_at": "2026-12-11T22:13:58.407867+00:00",
+      "finished_at": "2026-12-11T22:13:58.606070+00:00",
+      "source_receipt_sha256": "80f282558219f5a3ad6d4f12dce73ad8279afd8264074fb0688bcec9a31f751e"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 0.2310325840371661,
+      "started_at": "2026-12-11T23:36:38.601720+00:00",
+      "finished_at": "2026-12-11T23:36:38.832853+00:00",
+      "source_receipt_sha256": "8fe6cbfe7b31461b8aa2d6ca5c7db8c7a3a59025761444827485947dc9f76b02"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 0.2235474999761209,
+      "started_at": "2026-12-11T23:53:36.249303+00:00",
+      "finished_at": "2026-12-11T23:53:36.473267+00:00",
+      "source_receipt_sha256": "86374553d90c9853bbc47659fcf9729ede35dc93a95678c3ef7fa4d66b873b7c"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "a",
+      "seconds": 0.3841885239817202,
+      "started_at": "2026-12-11T22:38:18.250116+00:00",
+      "finished_at": "2026-12-11T22:38:18.634365+00:00",
+      "source_receipt_sha256": "e52b707653e70a22ac7d2d73f99dae2964cc67b894f12bb260bc02d539763e17"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "a",
+      "seconds": 0.3953552129678428,
+      "started_at": "2026-12-12T00:00:01.792545+00:00",
+      "finished_at": "2026-12-12T00:00:02.187962+00:00",
+      "source_receipt_sha256": "53b492d8cc5fcfa7b9872f104acfd31a43bf45debd38f6982d579c1424a257a5"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "a",
+      "seconds": 0.3831441910006106,
+      "started_at": "2026-12-12T00:42:17.481896+00:00",
+      "finished_at": "2026-12-12T00:42:17.865118+00:00",
+      "source_receipt_sha256": "ba0f26827998378d3fa5ca7b611aed2e740b560b5070f978ff4b2d49962e0940"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "c)",
+      "strict_pass": true,
+      "instruction_passes": [
+        true
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "2d2e9ceb1db2bc94a266f3e8b24b8f5527f48157919d78a0f9404a331b62720a",
+      "token_ids_sha256": "af81b40243e715eede5ad567d19ea85466c17ff28d18d81966b6ed9e7b436352",
+      "token_ids": [66, 8, 151645]
+    }
+  },
+  "prompt_token_sha256": "c7c1ac1e1051b894866fe5a8573a489ba12a5025c159268805a0f948817c1c8d",
+  "prompt_token_ids": [151644, 872, 198, 16141, 448, 825, 315, 279, 2701, 2606, 25, 264, 701, 293, 701, 272, 701, 294, 568, 3155, 537, 2968, 894, 16148, 13, 33981, 8806, 17843, 320, 1911, 49, 8, 21538, 311, 5508, 8806, 17289, 311, 1467, 23700, 13, 576, 5068, 315, 458, 5752, 49, 1849, 374, 16878, 304, 3793, 315, 279, 3409, 1465, 4379, 320, 39351, 8, 892, 39995, 2326, 4494, 315, 17843, 5975, 3650, 688, 362, 13, 260, 3719, 10446, 688, 425, 13, 260, 17101, 290, 688, 356, 13, 260, 23995, 367, 688, 422, 13, 260, 1581, 52625, 151645, 198, 151644, 77091, 198]
+}

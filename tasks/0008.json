@@ -1,0 +1,94 @@
+{
+  "task_id": 8,
+  "prompt": "Use at least 4.0 different coordinating conjunctions in the response. This delayed obliteration of the arterial lumen may occur by one of several mechanisms. The roughened or torn arterial intima attracts platelets, fibrin, and red cells, resulting in a traumatic thrombosis. On occasion, the flow of blood may elevate the torn distal end of the intima, creating a subintimal dissection and lifting an intimal flap that occludes the distal lumen. Moreover, even though the inner and outer coats of the artery remain intact, an intramural hematoma may form that obliterates the lumen of the artery..  explain more",
+  "instructions": [
+    {
+      "id": "count:conjunctions",
+      "kwargs": {
+        "small_n": 4.0
+      }
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 6.875238707987592,
+      "started_at": "2026-12-11T22:00:39.255419+00:00",
+      "finished_at": "2026-12-11T22:00:46.131374+00:00",
+      "source_receipt_sha256": "caa0716aa3d91744feb2a6687871af60617e98c7d7034174bb8d1b2a5aad56c8"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 6.788264542003162,
+      "started_at": "2026-12-11T23:21:36.261765+00:00",
+      "finished_at": "2026-12-11T23:21:43.050274+00:00",
+      "source_receipt_sha256": "fb63026afdd26cf27eee830027147a8f50820868e1db1094f383c520287f937f"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 7.894424875034019,
+      "started_at": "2026-12-11T23:40:25.624511+00:00",
+      "finished_at": "2026-12-11T23:40:33.519410+00:00",
+      "source_receipt_sha256": "baebfd5ca7cc0aa2d05c28da1e3d0b658e43633fe96f42bed1d9f7dd80637dc0"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 21.724486453924328,
+      "started_at": "2026-12-11T22:07:15.926414+00:00",
+      "finished_at": "2026-12-11T22:07:37.651086+00:00",
+      "source_receipt_sha256": "b4c873a77d691b5fc878a3bb8d93d393137da759bad41a3e91805a93a340fa55"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 20.184456751914695,
+      "started_at": "2026-12-11T23:28:25.306420+00:00",
+      "finished_at": "2026-12-11T23:28:45.491025+00:00",
+      "source_receipt_sha256": "17589357241792c5dcd451a6ecd96858f4542df6d5ac1b16f2d9762244fd3d9f"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 20.119924982078373,
+      "started_at": "2026-12-12T00:11:20.961844+00:00",
+      "finished_at": "2026-12-12T00:11:41.081976+00:00",
+      "source_receipt_sha256": "d79c558eca243e3d799899698aca11103b0f23962338074f1e21bd6900645c44"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "Certainly! Let's expand on the explanation using at least four different coordinating conjunctions—**and**, **but**, **or**, and **so**—to enhance clarity and connection between ideas:\n\nThe delayed obliteration of the arterial lumen may occur by one of several mechanisms. First, the roughened or torn arterial intima attracts platelets, fibrin, and red blood cells, resulting in a traumatic thrombosis. **And** because this process involves the activation of the coagulation cascade, the thrombus can grow progressively, further narrowing the vessel. **However**, in some cases, the blood flow itself may be strong enough to elevate the torn distal end of the intima, leading to a subintimal dissection. **Or**, if the intimal tear is small, the blood may seep into the media layer, forming an intramural hematoma. **Moreover**, even though the inner and outer coats of the artery remain intact, this hematoma can expand and compress the true lumen, effectively obstructing blood flow. **So**, despite the structural integrity of the arterial wall, the lumen may still be completely occluded due to internal pressure and displacement of tissue.\n\nIn summary, the mechanisms of delayed lumen obliteration are diverse: thrombosis, dissection, or hematoma formation—each potentially occurring independently or in combination. **And** while the artery may appear structurally intact, the functional consequences can be severe, leading to ischemia or tissue necrosis downstream. **But** understanding these pathways is crucial for accurate diagnosis and timely intervention. **Or**, if left untreated, the condition may progress to critical limb ischemia or even limb loss. **So**, clinicians must remain vigilant in recognizing subtle signs of arterial injury, especially in trauma patients.",
+      "strict_pass": true,
+      "instruction_passes": [
+        true
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "0c54c37987cee9c1a461a4a0c5107eca1044c29b60c2ac3f4d9828614aaea615",
+      "token_ids_sha256": "2c6b3227c3c425d6a7b2851f82f5d4e510c0219754f429a51fc1bef24a8b5e04",
+      "token_ids": [95456, 0, 6771, 594, 9225, 389, 279, 16148, 1667, 518, 3245, 3040, 2155, 65415, 31446, 82, 2293, 334, 437, 97219, 3070, 8088, 97219, 3070, 269, 97219, 323, 3070, 704, 334, 2293, 983, 18379, 31273, 323, 3633, 1948, 6708, 1447, 785, 22706, 93344, 36722, 315, 279, 79835, 326, 27899, 1231, 12170, 553, 825, 315, 3807, 23783, 13, 5512, 11, 279, 11165, 6758, 476, 21145, 79835, 526, 7523, 60091, 11968, 9942, 11, 94135, 258, 11, 323, 2518, 6543, 7761, 11, 12942, 304, 264, 53186, 83564, 65, 10704, 13, 3070, 3036, 334, 1576, 419, 1882, 17601, 279, 15099, 315, 279, 1062, 351, 2914, 42018, 11, 279, 83564, 10338, 646, 3063, 71759, 11, 4623, 97767, 279, 26182, 13, 3070, 11209, 97219, 304, 1045, 5048, 11, 279, 6543, 6396, 5086, 1231, 387, 3746, 3322, 311, 68630, 279, 21145, 1582, 278, 835, 315, 279, 526, 7523, 11, 6388, 311, 264, 1186, 396, 2861, 827, 2809, 13, 3070, 2195, 97219, 421, 279, 526, 2861, 17576, 374, 2613, 11, 279, 6543, 1231, 511, 747, 1119, 279, 3687, 6193, 11, 29064, 458, 10582, 309, 4176, 95749, 7786, 13, 3070, 57176, 97219, 1496, 3498, 279, 9179, 323, 15955, 55637, 315, 279, 64315, 7146, 34439, 11, 419, 95749, 7786, 646, 9225, 323, 24611, 279, 830, 326, 27899, 11, 13444, 53192, 287, 6543, 6396, 13, 3070, 4416, 97219, 8818, 279, 23759, 16614, 315, 279, 79835, 7002, 11, 279, 326, 27899, 1231, 2058, 387, 6587, 17796, 10181, 4152, 311, 5306, 7262, 323, 43053, 315, 19847, 382, 641, 12126, 11, 279, 23783, 315, 22706, 326, 27899, 93344, 36722, 525, 16807, 25, 83564, 65, 10704, 11, 827, 2809, 11, 476, 95749, 7786, 18003, 2293, 9547, 13581, 30865, 28135, 476, 304, 10601, 13, 3070, 3036, 334, 1393, 279, 64315, 1231, 4994, 2036, 41924, 34439, 11, 279, 15629, 15917, 646, 387, 15386, 11, 6388, 311, 97008, 685, 476, 19847, 19053, 62312, 51352, 13, 3070, 3983, 334, 8660, 1493, 42914, 374, 16587, 369, 13382, 22982, 323, 31000, 20949, 13, 3070, 2195, 97219, 421, 2115, 82820, 11, 279, 2971, 1231, 5098, 311, 9023, 47594, 97008, 685, 476, 1496, 47594, 4709, 13, 3070, 4416, 97219, 77445, 1969, 7146, 80234, 304, 48083, 26447, 11929, 315, 79835, 10895, 11, 5310, 304, 29888, 6835, 13, 151645]
+    },
+    "b": {
+      "text": "Certainly! Let's expand on the explanation using at least four different coordinating conjunctions—**and**, **but**, **or**, and **so**—to enhance clarity and connection between ideas:\n\nThe delayed obliteration of the arterial lumen may occur by one of several mechanisms. First, the roughened or torn arterial intima attracts platelets, fibrin, and red blood cells, resulting in a traumatic thrombosis. **And** because this process involves the activation of the coagulation cascade, the thrombus can grow progressively, further narrowing the lumen. **However**, in some cases, the blood flow itself may be strong enough to elevate the torn distal end of the intima, leading to a subintimal dissection. **Or**, if the force is insufficient to cause full dissection, the intima may simply flap over the lumen, acting like a valve that partially or completely blocks blood flow. **Moreover**, even though the inner and outer coats of the artery remain intact, an intramural hematoma may form—this is when blood leaks into the arterial wall, often due to a small rupture in the vasa vasorum. **So**, as the hematoma expands, it compresses the true lumen from within, effectively obstructing blood flow. **Therefore**, the combination of thrombosis, dissection, and intramural hematoma can all contribute to delayed occlusion, depending on the severity and location of the initial injury. **Thus**, understanding these mechanisms is crucial for diagnosing and managing arterial trauma effectively.",
+      "strict_pass": true,
+      "instruction_passes": [
+        true
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "1ed8efdf0d4b91ace478cd1be921fea434b099025f1e70b20ca7f99ffe95561b",
+      "token_ids_sha256": "4ccebfe436d95dcb9dd5dde2cf59ccc139f201bcf82454c3581a4795194067e8",
+      "token_ids": [95456, 0, 6771, 594, 9225, 389, 279, 16148, 1667, 518, 3245, 3040, 2155, 65415, 31446, 82, 2293, 334, 437, 97219, 3070, 8088, 97219, 3070, 269, 97219, 323, 3070, 704, 334, 2293, 983, 18379, 31273, 323, 3633, 1948, 6708, 1447, 785, 22706, 93344, 36722, 315, 279, 79835, 326, 27899, 1231, 12170, 553, 825, 315, 3807, 23783, 13, 5512, 11, 279, 11165, 6758, 476, 21145, 79835, 526, 7523, 60091, 11968, 9942, 11, 94135, 258, 11, 323, 2518, 6543, 7761, 11, 12942, 304, 264, 53186, 83564, 65, 10704, 13, 3070, 3036, 334, 1576, 419, 1882, 17601, 279, 15099, 315, 279, 1062, 351, 2914, 42018, 11, 279, 83564, 10338, 646, 3063, 71759, 11, 4623, 97767, 279, 326, 27899, 13, 3070, 11209, 97219, 304, 1045, 5048, 11, 279, 6543, 6396, 5086, 1231, 387, 3746, 3322, 311, 68630, 279, 21145, 1582, 278, 835, 315, 279, 526, 7523, 11, 6388, 311, 264, 1186, 396, 2861, 827, 2809, 13, 3070, 2195, 97219, 421, 279, 5344, 374, 38313, 311, 5240, 2480, 827, 2809, 11, 279, 526, 7523, 1231, 4936, 66433, 916, 279, 326, 27899, 11, 15358, 1075, 264, 31430, 429, 25244, 476, 6587, 10010, 6543, 6396, 13, 3070, 57176, 97219, 1496, 3498, 279, 9179, 323, 15955, 55637, 315, 279, 64315, 7146, 34439, 11, 458, 10582, 309, 4176, 95749, 7786, 1231, 1352, 2293, 574, 374, 979, 6543, 36696, 1119, 279, 79835, 7002, 11, 3545, 4152, 311, 264, 2613, 88769, 304, 279, 348, 15428, 43396, 33006, 13, 3070, 4416, 97219, 438, 279, 95749, 7786, 51856, 11, 432, 24611, 288, 279, 830, 326, 27899, 504, 2878, 11, 13444, 53192, 287, 6543, 6396, 13, 3070, 54815, 97219, 279, 10601, 315, 83564, 65, 10704, 11, 827, 2809, 11, 323, 10582, 309, 4176, 95749, 7786, 646, 678, 16792, 311, 22706, 17796, 8957, 11, 11649, 389, 279, 29920, 323, 3728, 315, 279, 2856, 10895, 13, 3070, 44500, 97219, 8660, 1493, 23783, 374, 16587, 369, 13191, 14421, 323, 18150, 79835, 29888, 13444, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "5f8199ca7e5757304952e38a93db6754abc5b1ee5fcae84641bb111452abb3f1",
+  "prompt_token_ids": [151644, 872, 198, 10253, 518, 3245, 220, 19, 13, 15, 2155, 65415, 31446, 82, 304, 279, 2033, 13, 1096, 22706, 93344, 36722, 315, 279, 79835, 326, 27899, 1231, 12170, 553, 825, 315, 3807, 23783, 13, 576, 11165, 6758, 476, 21145, 79835, 526, 7523, 60091, 11968, 9942, 11, 94135, 258, 11, 323, 2518, 7761, 11, 12942, 304, 264, 53186, 83564, 65, 10704, 13, 1913, 13101, 11, 279, 6396, 315, 6543, 1231, 68630, 279, 21145, 1582, 278, 835, 315, 279, 526, 7523, 11, 6825, 264, 1186, 396, 2861, 827, 2809, 323, 32410, 458, 526, 2861, 66433, 429, 17796, 7396, 279, 1582, 278, 326, 27899, 13, 22827, 11, 1496, 3498, 279, 9179, 323, 15955, 55637, 315, 279, 64315, 7146, 34439, 11, 458, 10582, 309, 4176, 95749, 7786, 1231, 1352, 429, 1508, 68091, 973, 279, 326, 27899, 315, 279, 64315, 496, 220, 10339, 803, 151645, 198, 151644, 77091, 198]
+}

@@ -1,0 +1,86 @@
+{
+  "task_id": 217,
+  "prompt": "Ensure each word in your response has at least one consonant cluster (two or more consonants together). Alternate between words with odd and even numbers of syllables. rewrite: organising multiple teams to align and start work on the same delivery",
+  "instructions": [
+    {
+      "id": "words:consonants",
+      "kwargs": {}
+    },
+    {
+      "id": "words:odd_even_syllables",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 0.8000446670339443,
+      "started_at": "2026-12-11T22:13:11.572983+00:00",
+      "finished_at": "2026-12-11T22:13:12.373541+00:00",
+      "source_receipt_sha256": "0eceee1ec2ba8dd276d5ee6257ebd4edfd8800932bb964bac4532dad8c53f8eb"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 0.5419681670027785,
+      "started_at": "2026-12-11T23:35:46.210845+00:00",
+      "finished_at": "2026-12-11T23:35:46.752899+00:00",
+      "source_receipt_sha256": "e6f55e97bb0afddb7a66699ee5a325b8d981b0024a1e6f231d2fb15b715cc7df"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 0.4060696669621393,
+      "started_at": "2026-12-11T23:52:54.497668+00:00",
+      "finished_at": "2026-12-11T23:52:54.903876+00:00",
+      "source_receipt_sha256": "8fa8e87c63435431963254c098487a140f5d6e0cd10f8256507bda20b01c0f39"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "a",
+      "seconds": 0.9898534979438409,
+      "started_at": "2026-12-11T22:36:43.446350+00:00",
+      "finished_at": "2026-12-11T22:36:44.436277+00:00",
+      "source_receipt_sha256": "4c9e76a03a6392de8e9a49fc4ac9ea15b37ccd13302425af6950d456fe9dddd6"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "a",
+      "seconds": 1.0335632809437811,
+      "started_at": "2026-12-11T23:58:22.026248+00:00",
+      "finished_at": "2026-12-11T23:58:23.059885+00:00",
+      "source_receipt_sha256": "3c125421dba9b528168065dbbb8077f916e56d9b90272f80d64e4abca1fa73e5"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "a",
+      "seconds": 1.0229413090273738,
+      "started_at": "2026-12-12T00:40:42.979891+00:00",
+      "finished_at": "2026-12-12T00:40:44.002916+00:00",
+      "source_receipt_sha256": "c1c9b976db4eadad977ce29a7f63b12c8cc61af05d9702e54933a199b431bcd2"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "Coordinating diverse squads to synchronize and initiate joint execution.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "8726c1250437f916c5419ea097c350efea8a53e29bea41fff13617ee40b8dc2f",
+      "token_ids_sha256": "d58cfef04daf97e0c0809613e07f2691cf07bc0ba853b36616aff144a66a030e",
+      "token_ids": [7339, 5986, 1095, 16807, 77196, 311, 63799, 323, 38101, 10284, 11320, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "d172d03fac1a689451128efe8a574e33fe26c084a9474b391aa759bd1450ce2a",
+  "prompt_token_ids": [151644, 872, 198, 64439, 1817, 3409, 304, 697, 2033, 702, 518, 3245, 825, 77505, 517, 10652, 320, 19789, 476, 803, 77505, 1783, 3786, 568, 74724, 1948, 4244, 448, 10322, 323, 1496, 5109, 315, 47604, 4788, 13, 18130, 25, 87071, 5248, 7263, 311, 5285, 323, 1191, 975, 389, 279, 1852, 9691, 151645, 198, 151644, 77091, 198]
+}

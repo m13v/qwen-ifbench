@@ -1,0 +1,92 @@
+{
+  "task_id": 231,
+  "prompt": "For a photodiode with a given Quantum efficiency, how its responsivity related with wavelength increase? Alternate between words with odd and even numbers of syllables.",
+  "instructions": [
+    {
+      "id": "words:odd_even_syllables",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 3.5042295000166632,
+      "started_at": "2026-12-11T22:16:55.884079+00:00",
+      "finished_at": "2026-12-11T22:16:59.388596+00:00",
+      "source_receipt_sha256": "ea125df5ad8a17be3b863d904b52e8736843ad74339efb4db6733a9bc1442bd5"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 3.2272236249991693,
+      "started_at": "2026-12-11T23:39:27.446080+00:00",
+      "finished_at": "2026-12-11T23:39:30.673492+00:00",
+      "source_receipt_sha256": "0a95b0d66e6b04e11b9d1cf59dabbe6ab04ef64d020455e0ad3b328e5b47f636"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 2.9203398330137134,
+      "started_at": "2026-12-11T23:56:12.174916+00:00",
+      "finished_at": "2026-12-11T23:56:15.095451+00:00",
+      "source_receipt_sha256": "8ab69078cb09eb7c99ab8d70f8b0520a31b3dfca6ba22c1ffecba03f59d148dc"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 8.35015094501432,
+      "started_at": "2026-12-11T22:45:47.415077+00:00",
+      "finished_at": "2026-12-11T22:45:55.765324+00:00",
+      "source_receipt_sha256": "bf99b516e9ad875989824fe93ef513185e92bf4f70fef9ccfb9c1508c23f18e3"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 8.374503278988414,
+      "started_at": "2026-12-12T00:07:34.132038+00:00",
+      "finished_at": "2026-12-12T00:07:42.506636+00:00",
+      "source_receipt_sha256": "7c781e163703450c0ac45f168f15e6408df8bab109069d8c1c5cebeb4d965b8f"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 8.321197184966877,
+      "started_at": "2026-12-12T00:49:47.846343+00:00",
+      "finished_at": "2026-12-12T00:49:56.167653+00:00",
+      "source_receipt_sha256": "caf3f4f239421cd7fc516df241fef492bf18d6323db0376ee1f0db11c5343606"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "When **wavelength** grows, **responsivity** falls—  \na **steady** trend, **not** a **fluctuation**.  \n\nQuantum **efficiency** stays **constant**,  \nyet **light** energy **diminishes** with **length**.  \n\nEach **photon** carries **less** punch,  \nso **current** drops—**no** surprise.  \n\nShorter **waves** pack **more** power,  \nlonger ones? **Weaker** output.  \n\nThus, **responsivity** declines—  \nas **wavelength** climbs, **step** by **step**.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "578fd89f1ca1b0dccabf202eff6f7497192b17ceaa7ed57273d03d3995707f83",
+      "token_ids_sha256": "7bd8f74c53a7fce5b311d49aebf36c075f96b64a5f2f9305ead9caf7cc77fd93",
+      "token_ids": [4498, 3070, 86, 34861, 334, 27715, 11, 3070, 81589, 1927, 334, 17066, 2293, 2303, 64, 3070, 71666, 334, 9149, 11, 3070, 1921, 334, 264, 3070, 1489, 667, 4002, 334, 13, 18611, 44220, 372, 3070, 6445, 10387, 334, 26558, 3070, 18077, 97219, 2303, 46392, 3070, 4145, 334, 4802, 3070, 12927, 18176, 288, 334, 448, 3070, 4129, 334, 13, 18611, 4854, 3070, 759, 25849, 334, 23377, 3070, 1717, 334, 20380, 11, 2303, 704, 3070, 3231, 334, 21025, 2293, 334, 2152, 334, 12761, 13, 18611, 12472, 261, 3070, 57265, 334, 3769, 3070, 6384, 334, 2355, 11, 2303, 4825, 261, 6174, 30, 3070, 1654, 4407, 334, 2550, 13, 18611, 44500, 11, 3070, 81589, 1927, 334, 56954, 2293, 2303, 300, 3070, 86, 34861, 334, 76411, 11, 3070, 9520, 334, 553, 3070, 9520, 334, 13, 151645]
+    },
+    "b": {
+      "text": "When **wavelength** grows, **responsivity** falls—  \na **steady** trend, **not** a **fluctuation**.  \n\nQuantum **efficiency** stays **constant**,  \nyet **light** energy **diminishes**.  \n\nLonger **waves** carry **less** punch,  \nso **fewer** electrons **arise**.  \n\nThus, **responsivity** dips—  \na **natural** law, **not** a **fluke**.  \n\nAs **wavelength** climbs, **output** fades—  \na **simple** rule, **clear** and **true**.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "6a50292f87272f03e6b28766cd3d1791975e1605403390f18a41a2cf11a5c950",
+      "token_ids_sha256": "9b001c52caf8bd7476ddaa5744a9e7e66621de59cc91319da729e1fc23fc8667",
+      "token_ids": [4498, 3070, 86, 34861, 334, 27715, 11, 3070, 81589, 1927, 334, 17066, 2293, 2303, 64, 3070, 71666, 334, 9149, 11, 3070, 1921, 334, 264, 3070, 1489, 667, 4002, 334, 13, 18611, 44220, 372, 3070, 6445, 10387, 334, 26558, 3070, 18077, 97219, 2303, 46392, 3070, 4145, 334, 4802, 3070, 12927, 18176, 288, 334, 13, 18611, 6583, 261, 3070, 57265, 334, 6777, 3070, 1717, 334, 20380, 11, 2303, 704, 3070, 70730, 261, 334, 56578, 3070, 277, 1064, 334, 13, 18611, 44500, 11, 3070, 81589, 1927, 334, 96504, 2293, 2303, 64, 3070, 52880, 334, 2329, 11, 3070, 1921, 334, 264, 3070, 1489, 10430, 334, 13, 18611, 2121, 3070, 86, 34861, 334, 76411, 11, 3070, 3006, 334, 86409, 2293, 2303, 64, 3070, 22944, 334, 5912, 11, 3070, 7422, 334, 323, 3070, 1866, 334, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "f6af110ff2a5810e06c554527dd83e30a7f94095fb0efb770dfb63512f5fe842",
+  "prompt_token_ids": [151644, 872, 198, 2461, 264, 4503, 30459, 534, 448, 264, 2661, 55313, 15024, 11, 1246, 1181, 4200, 1927, 5435, 448, 45306, 5263, 30, 74724, 1948, 4244, 448, 10322, 323, 1496, 5109, 315, 47604, 4788, 13, 151645, 198, 151644, 77091, 198]
+}

@@ -1,0 +1,92 @@
+{
+  "task_id": 223,
+  "prompt": "Please rewrite the below sentence in 20 different ways using concrete language and avoiding abstract language, whilst maintaining the same structure and message.  “$100 will support the entire lifecycle of five rainforest trees, from their small beginnings as seeds to their grand presence as established fixtures in a restored rainforest, creating a lasting legacy of a thriving ecosystem for future generations to enjoy. In your response, the last word of each sentence must become the first word of the next sentence.",
+  "instructions": [
+    {
+      "id": "words:last_first",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 7.243930917000398,
+      "started_at": "2026-12-11T22:02:14.134201+00:00",
+      "finished_at": "2026-12-11T22:02:21.378327+00:00",
+      "source_receipt_sha256": "a5f263c6275e029c5bab32df86397df83768c6865b55c9165a5d614e623f3599"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 7.570067458029371,
+      "started_at": "2026-12-11T23:23:11.252548+00:00",
+      "finished_at": "2026-12-11T23:23:18.822680+00:00",
+      "source_receipt_sha256": "289745dd6e8ef449fff3e9adf76e847fa6416fcfafc1e36d7685af12cdeb3d9b"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 8.919702957966365,
+      "started_at": "2026-12-11T23:42:20.807139+00:00",
+      "finished_at": "2026-12-11T23:42:29.727264+00:00",
+      "source_receipt_sha256": "7abaa295a11f0218e7785ecd6b948ee9741844d996aee2d104b6d7c549f8b0be"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 30.315609037992544,
+      "started_at": "2026-12-11T22:12:51.458621+00:00",
+      "finished_at": "2026-12-11T22:13:21.774389+00:00",
+      "source_receipt_sha256": "8206397df65b12098403aedba704eb62777121d7cdf05b2f7a9e43dd31a59fb7"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 30.30909862893168,
+      "started_at": "2026-12-11T23:33:58.273508+00:00",
+      "finished_at": "2026-12-11T23:34:28.582775+00:00",
+      "source_receipt_sha256": "5f6be5ee814110033cfb17ab3dd666e563a6931e2323f01c01c8c8a173fe36f8"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 30.383937612059526,
+      "started_at": "2026-12-12T00:16:53.497666+00:00",
+      "finished_at": "2026-12-12T00:17:23.881773+00:00",
+      "source_receipt_sha256": "975b34963cb16f5065d25501b64c460d5fdf710b17ef91c0a40f6a22e1e21df7"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "$100 will support the entire lifecycle of five rainforest trees, from their small beginnings as seeds to their grand presence as established fixtures in a restored rainforest, creating a lasting legacy of a thriving ecosystem for future generations to enjoy.  \nEnjoyment begins with the first sprout pushing through damp soil, its tiny green shoot reaching toward the sunlight.  \nSunlight warms the young leaves, fueling their growth as they stretch toward the canopy above.  \nAbove, the canopy forms a dense green roof, filtering light and sheltering countless creatures.  \nCreatures thrive in the sheltered branches, nesting, feeding, and raising their young in safety.  \nSafety allows the trees to grow stronger, their trunks thickening with each passing year.  \nYear after year, the trunks expand, forming rings that record the seasons of life.  \nLife pulses through the roots, drawing water and nutrients from deep within the earth.  \nEarth provides the foundation, anchoring the trees and connecting them through vast underground networks.  \nNetworks link the trees, sharing resources and warning of danger through chemical signals.  \nSignals alert the forest to drought, pests, or fire, helping the community survive.  \nSurvival depends on cooperation, with each tree contributing to the health of the whole.  \nWhole forests emerge from these connections, their diversity supporting complex food webs.  \nWebs of life include insects, birds, mammals, and fungi, all interdependent and essential.  \nEssential species pollinate flowers, disperse seeds, and break down dead matter.  \nMatter returns to the soil, enriching it for future generations of plants.  \nGenerations grow and die, their cycles sustaining the forest’s rhythm and balance.  \nBalance ensures the forest remains vibrant, resilient, and full of wonder.  \nWonder inspires people to protect and restore, passing the gift forward.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "b4920e9739f6157db4ead706d4f338c787a80ac999e7b17f14ce1936cae5c2d2",
+      "token_ids_sha256": "8d85fc03968a58d1c35c857683c0aa0021e76e12adb966f43a9fd16e81aa83e3",
+      "token_ids": [3, 16, 15, 15, 686, 1824, 279, 4453, 47508, 315, 4236, 11174, 50655, 12408, 11, 504, 862, 2613, 66382, 438, 19056, 311, 862, 6662, 9362, 438, 9555, 37664, 304, 264, 27003, 11174, 50655, 11, 6825, 264, 28769, 19588, 315, 264, 52314, 24982, 369, 3853, 21787, 311, 4669, 13, 2303, 38704, 478, 12033, 448, 279, 1156, 8151, 411, 17461, 1526, 40269, 17171, 11, 1181, 13673, 6176, 6102, 18739, 8841, 279, 39020, 13, 2303, 30092, 4145, 4116, 1011, 279, 3908, 10901, 11, 10416, 287, 862, 6513, 438, 807, 14501, 8841, 279, 62971, 3403, 13, 2303, 58807, 11, 279, 62971, 7586, 264, 27950, 6176, 15134, 11, 29670, 3100, 323, 22906, 287, 27601, 19970, 13, 2303, 30744, 1413, 40872, 304, 279, 22906, 291, 23091, 11, 66710, 11, 24991, 11, 323, 18545, 862, 3908, 304, 7149, 13, 2303, 73037, 6147, 279, 12408, 311, 3063, 16245, 11, 862, 489, 15296, 12045, 6019, 448, 1817, 12299, 1042, 13, 2303, 9490, 1283, 1042, 11, 279, 489, 15296, 9225, 11, 29064, 24544, 429, 3255, 279, 15584, 315, 2272, 13, 2303, 25749, 65457, 1526, 279, 19703, 11, 13330, 3015, 323, 36393, 504, 5538, 2878, 279, 9393, 13, 2303, 43824, 5707, 279, 16266, 11, 33230, 5503, 279, 12408, 323, 20913, 1105, 1526, 12767, 25260, 14155, 13, 2303, 12320, 82, 2656, 279, 12408, 11, 11560, 4963, 323, 9958, 315, 7978, 1526, 11483, 17289, 13, 2303, 96659, 5115, 279, 13638, 311, 36746, 11, 74956, 11, 476, 3940, 11, 10476, 279, 3942, 17697, 13, 2303, 62343, 3936, 13798, 389, 23046, 11, 448, 1817, 4916, 28720, 311, 279, 2820, 315, 279, 4361, 13, 2303, 90582, 35558, 32944, 504, 1493, 13234, 11, 862, 19492, 12613, 6351, 3607, 80920, 13, 2303, 1654, 1279, 315, 2272, 2924, 40811, 11, 19654, 11, 55569, 11, 323, 80440, 11, 678, 946, 37555, 323, 7565, 13, 2303, 37438, 2283, 9419, 7085, 3277, 19281, 11, 827, 81244, 19056, 11, 323, 1438, 1495, 5593, 4925, 13, 2303, 44, 1650, 4675, 311, 279, 17171, 11, 30418, 287, 432, 369, 3853, 21787, 315, 10779, 13, 2303, 5531, 804, 3063, 323, 2746, 11, 862, 24484, 79084, 279, 13638, 748, 36290, 323, 8172, 13, 2303, 21190, 25351, 279, 13638, 8458, 32976, 11, 58680, 11, 323, 2480, 315, 5775, 13, 2303, 61272, 69290, 1251, 311, 6016, 323, 14952, 11, 12299, 279, 8189, 4637, 13, 151645]
+    },
+    "b": {
+      "text": "$100 will support the entire lifecycle of five rainforest trees, from their small beginnings as seeds to their grand presence as established fixtures in a restored rainforest, creating a lasting legacy of a thriving ecosystem for future generations to enjoy.  \nEnjoyment begins with the first sprout pushing through damp soil, its tiny green leaves unfurling toward the sun.  \nEnjoyment grows as roots anchor deep into rich, dark earth, drawing water and nutrients from the forest floor.  \nEnjoyment expands as saplings stretch taller each year, their trunks thickening with rings of growth.  \nEnjoyment deepens as branches spread wide, forming a canopy that shelters birds and insects.  \nEnjoyment thrives as the trees host orchids, mosses, and vines that cling to their bark like living tapestries.  \nEnjoyment echoes through the rustle of leaves in the wind, a sound that carries through the forest like a whisper.  \nEnjoyment pulses through the roots that weave together in underground networks, sharing resources with neighbors.  \nEnjoyment blooms in the shade they cast, where ferns and wildflowers flourish beneath their protective arms.  \nEnjoyment radiates from the fruit they bear—berries, nuts, and seeds that feed countless creatures.  \nEnjoyment sustains the animals that nest in their hollows, raise young in their branches, and find shelter in their shade.  \nEnjoyment returns to the soil when leaves fall and decompose, enriching the ground for new life.  \nEnjoyment endures as the trees stand tall through storms, their roots gripping the earth like ancient hands.  \nEnjoyment remains in the memory of children who climb their trunks, marvel at their height, and learn their names.  \nEnjoyment lingers in the scent of damp bark and fresh greenery, a fragrance that lingers in the air.  \nEnjoyment echoes in the songs of birds that return each spring to build nests in their limbs.  \nEnjoyment flows through the streams that run clear beneath their roots, fed by the forest’s natural filtration.  \nEnjoyment inspires the hands that plant them, care for them, and protect them from harm.  \nEnjoyment lives on in the stories told by elders about the day the forest came back to life.  \nEnjoyment will continue long after we are gone, a gift passed from one generation to the next.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "51848bc34a13658d2e84d58262a7778b8ae7651333336a4c67ed5cba11050007",
+      "token_ids_sha256": "e3cbf266999393dd090a207e58dc9d2a361a4b0e970fd63ac8e8e25316ad1a30",
+      "token_ids": [3, 16, 15, 15, 686, 1824, 279, 4453, 47508, 315, 4236, 11174, 50655, 12408, 11, 504, 862, 2613, 66382, 438, 19056, 311, 862, 6662, 9362, 438, 9555, 37664, 304, 264, 27003, 11174, 50655, 11, 6825, 264, 28769, 19588, 315, 264, 52314, 24982, 369, 3853, 21787, 311, 4669, 13, 2303, 38704, 478, 12033, 448, 279, 1156, 8151, 411, 17461, 1526, 40269, 17171, 11, 1181, 13673, 6176, 10901, 9474, 1085, 287, 8841, 279, 7015, 13, 2303, 38704, 478, 27715, 438, 19703, 17105, 5538, 1119, 9080, 11, 6319, 9393, 11, 13330, 3015, 323, 36393, 504, 279, 13638, 6422, 13, 2303, 38704, 478, 51856, 438, 34635, 18812, 14501, 49909, 1817, 1042, 11, 862, 489, 15296, 12045, 6019, 448, 24544, 315, 6513, 13, 2303, 38704, 478, 5538, 724, 438, 23091, 8865, 6884, 11, 29064, 264, 62971, 429, 51788, 19654, 323, 40811, 13, 2303, 38704, 478, 8807, 1886, 438, 279, 12408, 3468, 40145, 3365, 11, 77243, 288, 11, 323, 85429, 429, 77164, 311, 862, 53742, 1075, 5382, 16971, 267, 4019, 13, 2303, 38704, 478, 69957, 1526, 279, 23071, 273, 315, 10901, 304, 279, 9956, 11, 264, 5112, 429, 23377, 1526, 279, 13638, 1075, 264, 34855, 13, 2303, 38704, 478, 65457, 1526, 279, 19703, 429, 67508, 3786, 304, 25260, 14155, 11, 11560, 4963, 448, 18709, 13, 2303, 38704, 478, 91789, 304, 279, 27501, 807, 6311, 11, 1380, 87024, 82, 323, 8380, 88670, 66684, 23969, 862, 28119, 11715, 13, 2303, 38704, 478, 11900, 973, 504, 279, 13779, 807, 11722, 2293, 35889, 11, 29949, 11, 323, 19056, 429, 5395, 27601, 19970, 13, 2303, 38704, 478, 10235, 1735, 279, 9898, 429, 22791, 304, 862, 41802, 82, 11, 4828, 3908, 304, 862, 23091, 11, 323, 1477, 22906, 304, 862, 27501, 13, 2303, 38704, 478, 4675, 311, 279, 17171, 979, 10901, 4399, 323, 28502, 2900, 11, 30418, 287, 279, 4910, 369, 501, 2272, 13, 2303, 38704, 478, 835, 1413, 438, 279, 12408, 2498, 16217, 1526, 43483, 11, 862, 19703, 80191, 279, 9393, 1075, 13833, 6078, 13, 2303, 38704, 478, 8458, 304, 279, 4938, 315, 2841, 879, 25367, 862, 489, 15296, 11, 44782, 518, 862, 2608, 11, 323, 3960, 862, 5036, 13, 2303, 38704, 478, 326, 14105, 304, 279, 40366, 315, 40269, 53742, 323, 7722, 6176, 722, 11, 264, 55127, 429, 326, 14105, 304, 279, 3720, 13, 2303, 38704, 478, 69957, 304, 279, 11674, 315, 19654, 429, 470, 1817, 10464, 311, 1936, 95121, 304, 862, 48595, 13, 2303, 38704, 478, 27455, 1526, 279, 23045, 429, 1598, 2797, 23969, 862, 19703, 11, 22313, 553, 279, 13638, 748, 5810, 74938, 13, 2303, 38704, 478, 69290, 279, 6078, 429, 6008, 1105, 11, 2453, 369, 1105, 11, 323, 6016, 1105, 504, 11428, 13, 2303, 38704, 478, 6305, 389, 304, 279, 7343, 3229, 553, 60676, 911, 279, 1899, 279, 13638, 3697, 1182, 311, 2272, 13, 2303, 38704, 478, 686, 3060, 1293, 1283, 582, 525, 8048, 11, 264, 8189, 5823, 504, 825, 9471, 311, 279, 1790, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "14b0ada8adbc4735b7ddf62b15920249d39b59cbf30dfd694dc8e157b6f93e79",
+  "prompt_token_ids": [151644, 872, 198, 5501, 18130, 279, 3685, 11652, 304, 220, 17, 15, 2155, 5510, 1667, 14175, 4128, 323, 30426, 8115, 4128, 11, 23856, 20337, 279, 1852, 5944, 323, 1943, 13, 220, 1036, 3, 16, 15, 15, 686, 1824, 279, 4453, 47508, 315, 4236, 11174, 50655, 12408, 11, 504, 862, 2613, 66382, 438, 19056, 311, 862, 6662, 9362, 438, 9555, 37664, 304, 264, 27003, 11174, 50655, 11, 6825, 264, 28769, 19588, 315, 264, 52314, 24982, 369, 3853, 21787, 311, 4669, 13, 758, 697, 2033, 11, 279, 1537, 3409, 315, 1817, 11652, 1969, 3635, 279, 1156, 3409, 315, 279, 1790, 11652, 13, 151645, 198, 151644, 77091, 198]
+}

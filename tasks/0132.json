@@ -1,0 +1,92 @@
+{
+  "task_id": 132,
+  "prompt": "For generative neural network AIs, what is memorization, and why should one care about whether memorization occurs? Your response must include bullet points denoted by * and at least one sub-bullet point denoted by - for each bullet point.",
+  "instructions": [
+    {
+      "id": "format:sub-bullets",
+      "kwargs": {}
+    }
+  ],
+  "trials": [
+    {
+      "platform": "mac",
+      "run": 1,
+      "output": "a",
+      "seconds": 5.901673250016756,
+      "started_at": "2026-12-11T22:01:37.082460+00:00",
+      "finished_at": "2026-12-11T22:01:42.984313+00:00",
+      "source_receipt_sha256": "0354f779f04032353d1c9eb31966e2be0d84569d84c69f688d453455f00150af"
+    },
+    {
+      "platform": "mac",
+      "run": 2,
+      "output": "a",
+      "seconds": 5.952867750020232,
+      "started_at": "2026-12-11T23:22:33.935207+00:00",
+      "finished_at": "2026-12-11T23:22:39.888212+00:00",
+      "source_receipt_sha256": "3db4fc93fc2faf2dd1f5f8a10cb411c96171545124b0919bd7a9c3cc3ffe43c5"
+    },
+    {
+      "platform": "mac",
+      "run": 3,
+      "output": "a",
+      "seconds": 6.96484704100294,
+      "started_at": "2026-12-11T23:41:35.906250+00:00",
+      "finished_at": "2026-12-11T23:41:42.871420+00:00",
+      "source_receipt_sha256": "19224c51336bb6bb26e001f789453a36ff27f99e7d14b7012434bdd5264b0721"
+    },
+    {
+      "platform": "a100",
+      "run": 1,
+      "output": "b",
+      "seconds": 24.870642264955677,
+      "started_at": "2026-12-11T22:10:25.464058+00:00",
+      "finished_at": "2026-12-11T22:10:50.334839+00:00",
+      "source_receipt_sha256": "10ea0e27c76ccd0de2c103e2b8bdc79d36579fa06eb23b8c1e5aa6a5afe495ee"
+    },
+    {
+      "platform": "a100",
+      "run": 2,
+      "output": "b",
+      "seconds": 24.76438461302314,
+      "started_at": "2026-12-11T23:31:32.844187+00:00",
+      "finished_at": "2026-12-11T23:31:57.608720+00:00",
+      "source_receipt_sha256": "cff783830424b3501957525057eb973988a454422c26fa7efe60a792ff669e1c"
+    },
+    {
+      "platform": "a100",
+      "run": 3,
+      "output": "b",
+      "seconds": 24.76560647704173,
+      "started_at": "2026-12-12T00:14:28.062868+00:00",
+      "finished_at": "2026-12-12T00:14:52.828629+00:00",
+      "source_receipt_sha256": "12d728896e3c96d832b8b18dc56150b4c92769f9f4756b0cd23240b684e630ef"
+    }
+  ],
+  "outputs": {
+    "a": {
+      "text": "* **Memorization in generative neural network AIs refers to the model's ability to reproduce training data verbatim or nearly verbatim, rather than generating novel, creative content.**  \n  - This occurs when the model learns specific input-output patterns so precisely that it can recall them directly during inference, especially if the training data contains unique or rare sequences.\n\n* **Memorization is problematic because it undermines the core purpose of generative models: to create original, diverse, and contextually appropriate content.**  \n  - When a model memorizes instead of generalizing, it fails to adapt to new or slightly different inputs, leading to repetitive or unoriginal outputs.\n\n* **Memorization raises serious privacy and ethical concerns, particularly when training data includes sensitive or personal information.**  \n  - For example, if a model memorizes a person’s private medical record or confidential conversation from training data, it could inadvertently leak that information when prompted, violating data protection laws like GDPR.\n\n* **Memorization can lead to overfitting, where the model performs well on training data but poorly on unseen or real-world data.**  \n  - This reduces the model’s robustness and reliability in practical applications, such as content creation, customer service bots, or medical diagnostics.\n\n* **Detecting and mitigating memorization is crucial for building trustworthy and responsible AI systems.**  \n  - Techniques like differential privacy, data sanitization, and model regularization are used to reduce memorization and ensure models generalize better while protecting user data.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "80d718fe7eba2649697ab7100cc8cf5adcc100f57cd39934ed74e11b9aa61079",
+      "token_ids_sha256": "f75683ad9b8ca4620a77f5fe88477ab32b9134d58cab3129452d417c3cf8efb7",
+      "token_ids": [9, 3070, 18816, 269, 2022, 304, 1766, 1388, 29728, 3922, 362, 3872, 19257, 311, 279, 1614, 594, 5726, 311, 22800, 4862, 821, 2739, 54748, 476, 7009, 2739, 54748, 11, 4751, 1091, 23163, 11514, 11, 11521, 2213, 13, 334, 2303, 220, 481, 1096, 13666, 979, 279, 1614, 46210, 3151, 1946, 59524, 12624, 773, 23638, 429, 432, 646, 19091, 1105, 5961, 2337, 44378, 11, 5310, 421, 279, 4862, 821, 5610, 4911, 476, 8848, 23700, 382, 9, 3070, 18816, 269, 2022, 374, 34933, 1576, 432, 95136, 279, 6200, 7428, 315, 1766, 1388, 4119, 25, 311, 1855, 4024, 11, 16807, 11, 323, 2266, 1832, 8311, 2213, 13, 334, 2303, 220, 481, 3197, 264, 1614, 16035, 4756, 4518, 315, 4586, 4849, 11, 432, 14525, 311, 10515, 311, 501, 476, 10078, 2155, 11127, 11, 6388, 311, 58077, 476, 650, 9889, 16275, 382, 9, 3070, 18816, 269, 2022, 24886, 6001, 12345, 323, 30208, 10520, 11, 7945, 979, 4862, 821, 5646, 16216, 476, 4345, 1995, 13, 334, 2303, 220, 481, 1752, 3110, 11, 421, 264, 1614, 16035, 4756, 264, 1697, 748, 869, 6457, 3255, 476, 26193, 10435, 504, 4862, 821, 11, 432, 1410, 69085, 23352, 429, 1995, 979, 28646, 11, 44362, 821, 9135, 6872, 1075, 90948, 382, 9, 3070, 18816, 269, 2022, 646, 2990, 311, 916, 6276, 1280, 11, 1380, 279, 1614, 26674, 1632, 389, 4862, 821, 714, 30455, 389, 63133, 476, 1931, 30084, 821, 13, 334, 2303, 220, 481, 1096, 25271, 279, 1614, 748, 21765, 2090, 323, 30538, 304, 14976, 8357, 11, 1741, 438, 2213, 9688, 11, 6002, 2473, 49529, 11, 476, 6457, 49418, 382, 9, 3070, 57193, 287, 323, 34990, 1095, 16035, 2022, 374, 16587, 369, 4752, 55942, 323, 8480, 15235, 5942, 13, 334, 2303, 220, 481, 64944, 1075, 40164, 12345, 11, 821, 19812, 2022, 11, 323, 1614, 87294, 525, 1483, 311, 7949, 16035, 2022, 323, 5978, 4119, 92540, 2664, 1393, 22184, 1196, 821, 13, 151645]
+    },
+    "b": {
+      "text": "* **Memorization in generative neural network AIs refers to the model's ability to reproduce training data verbatim or nearly verbatim, rather than generating novel, creative content.**  \n  - This occurs when the model learns exact patterns, phrases, or sequences from the training dataset instead of generalizing from them.  \n  - For example, a language model might repeat a specific sentence from its training corpus word-for-word when prompted.\n\n* **Memorization is problematic because it undermines the model’s ability to generate original, contextually appropriate content.**  \n  - Instead of synthesizing new ideas, the model may simply regurgitate past data, reducing its creative and adaptive value.  \n  - This can lead to outputs that feel stale, repetitive, or unoriginal, especially in applications like storytelling, content creation, or dialogue systems.\n\n* **Memorization raises serious privacy and ethical concerns, particularly when training data contains sensitive or personal information.**  \n  - If a model memorizes and later reproduces private details (e.g., medical records, financial data, or personal conversations), it can lead to data leaks.  \n  - This poses legal risks under regulations like GDPR or CCPA, where individuals have rights to data erasure and privacy.\n\n* **Memorization can compromise the model’s generalization performance and robustness.**  \n  - A model that memorizes training data may fail to adapt to new or slightly different inputs, as it lacks true understanding.  \n  - It may perform poorly on out-of-distribution examples, making it unreliable in real-world, dynamic environments.\n\n* **Detecting and mitigating memorization is crucial for building trustworthy and responsible AI systems.**  \n  - Techniques like differential privacy, data sanitization, and model auditing help reduce the risk of memorization.  \n  - Researchers and developers must prioritize transparency and accountability to ensure models do not inadvertently expose or replicate harmful or copyrighted content.",
+      "strict_pass": false,
+      "instruction_passes": [
+        false
+      ],
+      "stop_reason": "stop",
+      "text_sha256": "6dd140f26b7e970404cc34c06c41ef43b7406db57e28dc96450a7886c72e6f33",
+      "token_ids_sha256": "3abbf3a32ef0a6b9b94850e65c9b2d933cf835490ace6e577deb62e548781c86",
+      "token_ids": [9, 3070, 18816, 269, 2022, 304, 1766, 1388, 29728, 3922, 362, 3872, 19257, 311, 279, 1614, 594, 5726, 311, 22800, 4862, 821, 2739, 54748, 476, 7009, 2739, 54748, 11, 4751, 1091, 23163, 11514, 11, 11521, 2213, 13, 334, 2303, 220, 481, 1096, 13666, 979, 279, 1614, 46210, 4734, 12624, 11, 31747, 11, 476, 23700, 504, 279, 4862, 10337, 4518, 315, 4586, 4849, 504, 1105, 13, 2303, 220, 481, 1752, 3110, 11, 264, 4128, 1614, 2578, 13153, 264, 3151, 11652, 504, 1181, 4862, 42094, 3409, 15193, 37328, 979, 28646, 382, 9, 3070, 18816, 269, 2022, 374, 34933, 1576, 432, 95136, 279, 1614, 748, 5726, 311, 6923, 4024, 11, 2266, 1832, 8311, 2213, 13, 334, 2303, 220, 481, 12090, 315, 51289, 4849, 501, 6708, 11, 279, 1614, 1231, 4936, 1217, 5556, 19652, 3267, 821, 11, 17719, 1181, 11521, 323, 47132, 897, 13, 2303, 220, 481, 1096, 646, 2990, 311, 16275, 429, 2666, 50351, 11, 58077, 11, 476, 650, 9889, 11, 5310, 304, 8357, 1075, 47829, 11, 2213, 9688, 11, 476, 21276, 5942, 382, 9, 3070, 18816, 269, 2022, 24886, 6001, 12345, 323, 30208, 10520, 11, 7945, 979, 4862, 821, 5610, 16216, 476, 4345, 1995, 13, 334, 2303, 220, 481, 1416, 264, 1614, 16035, 4756, 323, 2937, 14503, 1603, 869, 3565, 320, 68, 1302, 2572, 6457, 7424, 11, 5896, 821, 11, 476, 4345, 20959, 701, 432, 646, 2990, 311, 821, 36696, 13, 2303, 220, 481, 1096, 33003, 5777, 15276, 1212, 14305, 1075, 90948, 476, 75921, 32, 11, 1380, 7775, 614, 3188, 311, 821, 2714, 3970, 323, 12345, 382, 9, 3070, 18816, 269, 2022, 646, 29385, 279, 1614, 748, 4586, 2022, 5068, 323, 21765, 2090, 13, 334, 2303, 220, 481, 362, 1614, 429, 16035, 4756, 4862, 821, 1231, 3690, 311, 10515, 311, 501, 476, 10078, 2155, 11127, 11, 438, 432, 36756, 830, 8660, 13, 2303, 220, 481, 1084, 1231, 2736, 30455, 389, 700, 8668, 1737, 13107, 10295, 11, 3259, 432, 66029, 304, 1931, 30084, 11, 8741, 21737, 382, 9, 3070, 57193, 287, 323, 34990, 1095, 16035, 2022, 374, 16587, 369, 4752, 55942, 323, 8480, 15235, 5942, 13, 334, 2303, 220, 481, 64944, 1075, 40164, 12345, 11, 821, 19812, 2022, 11, 323, 1614, 92496, 1492, 7949, 279, 5214, 315, 16035, 2022, 13, 2303, 220, 481, 58150, 323, 13402, 1969, 62552, 27231, 323, 38142, 311, 5978, 4119, 653, 537, 69085, 28141, 476, 45013, 27756, 476, 58613, 2213, 13, 151645]
+    }
+  },
+  "prompt_token_sha256": "33fbc131bb694f313e6572bbbce9c7a58ea4eda721e9824abfb17f80bab1fe0a",
+  "prompt_token_ids": [151644, 872, 198, 2461, 1766, 1388, 29728, 3922, 362, 3872, 11, 1128, 374, 16035, 2022, 11, 323, 3170, 1265, 825, 2453, 911, 3425, 16035, 2022, 13666, 30, 4615, 2033, 1969, 2924, 17432, 3501, 3371, 9253, 553, 353, 323, 518, 3245, 825, 1186, 1455, 22376, 1459, 3371, 9253, 553, 481, 369, 1817, 17432, 1459, 13, 151645, 198, 151644, 77091, 198]
+}
